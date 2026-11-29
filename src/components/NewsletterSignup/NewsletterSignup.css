@@ -1,6 +1,17 @@
 /* Sizes follow the box's own width (it sits in narrow and wide columns) */
 .newsletter-wrap { container-type: inline-size; }
 
+/* The bee meadow sits on top of the box, full width, as one card with it */
+.newsletter__banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2000 / 667;
+  object-fit: cover;
+  border-radius: 28px 28px 0 0;
+}
+.newsletter__banner + .newsletter { border-top-left-radius: 0; border-top-right-radius: 0; }
+
 /* Weekly email signup: the hero's gradient, a pill-shaped field with the button inside,
    and (on wide screens) a little stack of event cards to show what the email looks like. */
 .newsletter {

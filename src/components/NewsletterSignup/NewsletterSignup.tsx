@@ -5,6 +5,9 @@ import { allEvents } from '../../lib/events';
 import { getUpcoming } from '../../lib/dates';
 import { DateBlock } from '../DateBlock/DateBlock';
 import heroBg from '../../assets/hero-bg.jpg';
+import meadow700 from '../../assets/illustrations/bee-meadow-700.webp';
+import meadow1200 from '../../assets/illustrations/bee-meadow-1200.webp';
+import meadow2000 from '../../assets/illustrations/bee-meadow-2000.webp';
 import './NewsletterSignup.css';
 
 const FORMAT_ICON = { Online: ComputerDesktopIcon, 'In person': UserGroupIcon, Hybrid: ArrowsRightLeftIcon } as const;
@@ -22,6 +25,18 @@ export function NewsletterSignup({ heading = 'Get new events every Monday' }: { 
 
   return (
     <div className="newsletter-wrap">
+    {/* The bee meadow across the top of the box (decoration) */}
+    <img
+      className="newsletter__banner"
+      src={meadow1200}
+      srcSet={`${meadow700} 700w, ${meadow1200} 1200w, ${meadow2000} 2000w`}
+      sizes="(min-width: 90rem) 86rem, 100vw"
+      width={2000}
+      height={667}
+      alt=""
+      loading="lazy"
+      decoding="async"
+    />
     <section className="newsletter" aria-labelledby={`${id}-h`} style={{ ['--newsletter-bg' as string]: `url(${heroBg})` }}>
       <div className="newsletter__main">
         <p className="newsletter__kicker">The weekly email</p>
