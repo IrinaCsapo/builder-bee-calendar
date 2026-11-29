@@ -39,20 +39,22 @@
 .about__founders { display: grid; gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
 .about__founder {
   display: flex;
+  flex-wrap: wrap;          /* narrow cards: the LinkedIn button moves under the text */
   align-items: center;
   gap: var(--space-3);
   padding: var(--space-4);
   border: 1px solid var(--color-border);
   border-radius: 20px;
 }
-.about__founder > span:nth-child(2) { display: grid; flex: 1; }
-.about__role { font-size: var(--text-sm); }
+.about__who { display: grid; flex: 1 1 12rem; gap: 2px; }
+.about__role { font-size: var(--text-sm); font-weight: 600; }
+.about__title { font-size: var(--text-sm); line-height: 1.4; }
 .about__avatar {
   display: grid;
   place-items: center;
   flex: none;
-  width: 3.25rem;
-  height: 3.25rem;
+  width: 5rem;
+  height: 5rem;
   border-radius: 50%;
   color: #fff;
   font-family: var(--font-display);
@@ -71,6 +73,7 @@
   font-size: var(--text-sm);
   text-decoration: none;
 }
+.about__avatar--photo { object-fit: cover; align-self: flex-start; }
 .about__linkedin:hover { background: #000; color: #fff; }
 
 /* ---- Scattered → one list ---- */

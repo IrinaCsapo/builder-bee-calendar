@@ -21,10 +21,19 @@ export const TALLY_FORM_ID = 'J1p2jJ';
 export const SHOW_NAME = 'the show';
 export const SHOW_URL = '/about';
 
-// The two of us, shown on the About page. Leave linkedin empty to show the name without a link.
+// The two of us, shown on the About page (photos are in src/assets/founders). Leave linkedin empty to show
+// the name without a link. `title` is each of our LinkedIn headlines.
 export const FOUNDERS = [
-  { name: 'Irina', linkedin: 'https://www.linkedin.com/in/irinacsapo/' },
-  { name: 'Tracey', linkedin: 'https://www.linkedin.com/in/traceywindsor-host/' },
+  {
+    name: 'Irina',
+    linkedin: 'https://www.linkedin.com/in/irinacsapo/',
+    title: 'Product Designer | AI | UX | UI | Artist | Maker of Delightful Things',
+  },
+  {
+    name: 'Tracey',
+    linkedin: 'https://www.linkedin.com/in/traceywindsor-host/',
+    title: 'On-Camera Host, Talent & Creative Director | Social-First Series, Branded Entertainment & Immersive Experiences | Technology, Finance & Economics Fluent',
+  },
 ];
 
 // Umami analytics (cookieless, anonymous). Paste the website ID from Umami's settings here;

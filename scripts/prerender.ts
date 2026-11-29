@@ -113,7 +113,7 @@ const ORGANIZATION = {
   logo: `${SITE}/logo.png`,
   email: CONTACT_EMAIL,
   description: 'A free calendar of hackathons, workshops, meetups and conferences for women, non-binary people and allies in tech, online and around the world, updated every day.',
-  founder: FOUNDERS.map((f) => ({ '@type': 'Person', name: f.name, ...(f.linkedin ? { sameAs: [f.linkedin] } : {}) })),
+  founder: FOUNDERS.map((f) => ({ '@type': 'Person', name: f.name, jobTitle: f.title, ...(f.linkedin ? { sameAs: [f.linkedin] } : {}) })),
   sameAs: [REPO_URL],
 };
 const WEBSITE = { '@type': 'WebSite', '@id': `${SITE}/#website`, name: 'BuilderBee', url: `${SITE}/`, publisher: { '@id': `${SITE}/#organization` } };

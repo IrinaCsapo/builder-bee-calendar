@@ -7,12 +7,18 @@ import artSmall from '../assets/illustrations/hive-600.webp';
 import artLarge from '../assets/illustrations/hive-1000.webp';
 import logo from '../assets/builderbee-logo.svg';
 import './HowItWorksPage.css';
+import irina160 from '../assets/founders/irina-160.webp';
+import irina320 from '../assets/founders/irina-320.webp';
+import tracey160 from '../assets/founders/tracey-160.webp';
+import tracey320 from '../assets/founders/tracey-320.webp';
 import { NewsletterSignup } from '../components/NewsletterSignup/NewsletterSignup';
 import './AboutPage.css';
 
 // Where events for women in tech usually hide, before BuilderBee
 const SCATTERED = ['University sites', 'Meetup pages', 'Luma calendars', 'Newsletters', 'Group chats', 'LinkedIn posts'];
 const FOUNDER_COLOURS = ['#7B00DA', '#FF6600'];
+// Portraits by name; anyone without one gets a coloured initial
+const PHOTOS: Record<string, [string, string]> = { Irina: [irina160, irina320], Tracey: [tracey160, tracey320] };
 
 export function AboutPage() {
   useDocumentTitle('About');
@@ -42,12 +48,18 @@ export function AboutPage() {
         <ul className="about__founders" aria-label="The founders">
           {FOUNDERS.map((f, i) => (
             <li key={f.name} className="about__founder">
-              <span className="about__avatar" style={{ background: FOUNDER_COLOURS[i % FOUNDER_COLOURS.length] }} aria-hidden="true">
-                {f.name[0]}
-              </span>
-              <span>
+              {PHOTOS[f.name] ? (
+                <img className="about__avatar about__avatar--photo" src={PHOTOS[f.name][0]}
+                  srcSet={`${PHOTOS[f.name][0]} 1x, ${PHOTOS[f.name][1]} 2x`} width={80} height={80} alt="" loading="lazy" />
+              ) : (
+                <span className="about__avatar" style={{ background: FOUNDER_COLOURS[i % FOUNDER_COLOURS.length] }} aria-hidden="true">
+                  {f.name[0]}
+                </span>
+              )}
+              <span className="about__who">
                 <strong>{f.name}</strong>
                 <span className="about__role">Co-founder</span>
+                <span className="about__title">{f.title}</span>
               </span>
               {f.linkedin && (
                 <a className="about__linkedin" href={f.linkedin} target="_blank" rel="noopener noreferrer">
