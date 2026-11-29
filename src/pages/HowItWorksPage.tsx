@@ -10,6 +10,9 @@ import { getUpcoming } from '../lib/dates';
 import { ALL_COMMUNITIES } from '../data/communities';
 import { NewsletterSignup } from '../components/NewsletterSignup/NewsletterSignup';
 import './HowItWorksPage.css';
+import { PageArt } from '../components/PageArt/PageArt';
+import artSmall from '../assets/illustrations/bees-laptops-600.webp';
+import artLarge from '../assets/illustrations/bees-laptops-1000.webp';
 
 type Icon = ComponentType<SVGProps<SVGSVGElement>>;
 
@@ -51,6 +54,7 @@ export function HowItWorksPage() {
   useDocumentTitle('How it works');
   return (
     <div className="container how">
+      <PageArt small={artSmall} large={artLarge}>
       <header className="how__intro">
         <p className="how__kicker">How it works</p>
         <h1>Every event for women in tech, in one calendar</h1>
@@ -65,6 +69,7 @@ export function HowItWorksPage() {
           <div><dt>New events checked</dt><dd>Daily</dd></div>
         </dl>
       </header>
+      </PageArt>
 
       <section className="how__section" aria-labelledby="how-steps">
         <h2 id="how-steps">How events get on BuilderBee</h2>

@@ -6,6 +6,9 @@ import { ALL_COMMUNITIES, COMMUNITY_GROUPS, communitySlug, type Community } from
 import './HowItWorksPage.css';
 import { NewsletterSignup } from '../components/NewsletterSignup/NewsletterSignup';
 import './CommunitiesPage.css';
+import { PageArt } from '../components/PageArt/PageArt';
+import artSmall from '../assets/illustrations/hive-600.webp';
+import artLarge from '../assets/illustrations/hive-1000.webp';
 
 // One hero-lab colour per group
 export const GROUP_COLOURS = ['#7B00DA', '#FF6600', '#0006FA', '#21B700', '#FE06E5', '#009BE9'];
@@ -25,6 +28,7 @@ export function CommunitiesPage() {
 
   return (
     <div className="container how communities">
+      <PageArt small={artSmall} large={artLarge}>
       <header className="how__intro">
         <p className="how__kicker">Communities</p>
         <h1>Find your people</h1>
@@ -44,6 +48,7 @@ export function CommunitiesPage() {
           ))}
         </nav>
       </header>
+      </PageArt>
 
       {COMMUNITY_GROUPS.map((group, gi) => {
         const colour = GROUP_COLOURS[gi % GROUP_COLOURS.length];

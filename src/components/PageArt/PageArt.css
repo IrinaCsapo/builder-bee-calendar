@@ -1,0 +1,14 @@
+.page-art { display: grid; gap: var(--space-5); align-items: center; }
+.page-art__img {
+  order: -1;                 /* phones: picture first, as a banner */
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 55%;
+  border-radius: 24px;
+}
+@media (min-width: 56rem) {
+  .page-art { grid-template-columns: minmax(0, 1fr) minmax(16rem, 26rem); gap: var(--space-7); }
+  .page-art__img { order: 0; aspect-ratio: 1; border-radius: 32px; }
+}
