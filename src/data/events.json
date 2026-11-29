@@ -3607,5 +3607,27 @@
     "registration_url": "https://luma.com/ry5n6ucy",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/event-covers/kr/8071c8dc-6a0d-4008-84be-4e5f6385ea35.jpg",
     "source": "https://luma.com/ry5n6ucy"
+  },
+  {
+    "id": "women-who-build-holiday-builders-meetup-builtlist-2026",
+    "title": "Women Who Build: Holiday Builders Meetup",
+    "organiser": "BuiltList",
+    "event_type": "Meetup",
+    "format": "In person",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "timezone": "Asia/Colombo",
+    "city": "Colombo",
+    "country": "Sri Lanka",
+    "region": "Asia",
+    "lat": 6.9271,
+    "lng": 79.8612,
+    "themes": [],
+    "audience": "Women only, including founders, developers, designers, product people, indie hackers and anyone building something in Sri Lanka",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/xh4cj04a",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/q0/37380a84-667b-42dc-9db2-e15f2fed85e7.png",
+    "source": "https://luma.com/xh4cj04a"
   }
 ]
