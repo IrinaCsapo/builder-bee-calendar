@@ -41,9 +41,15 @@
   margin: var(--space-6) 0 0;
 }
 @media (min-width: 48rem) { .how__stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.how__stats div { padding: var(--space-4); border: 1px solid var(--color-border); border-radius: 18px; }
+.how__stats div {
+  display: flex;
+  flex-direction: column;   /* numbers sit on the bottom line, so they match even when a label wraps */
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+}
 .how__stats dt { font-size: var(--text-sm); font-weight: 600; }
-.how__stats dd { margin: 4px 0 0; font-family: var(--font-display); font-size: 2.25rem; line-height: 1; }
+.how__stats dd { margin: auto 0 0; padding-top: 4px; font-family: var(--font-display); font-size: 2.25rem; line-height: 1; }
 
 .how__section { margin-top: var(--space-8); }
 

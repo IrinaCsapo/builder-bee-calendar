@@ -4,7 +4,7 @@ import './PageArt.css';
 /**
  * A page intro with an illustration beside it (How it works, Communities).
  * Big screens: the intro on the left, a square picture in the empty space on the right.
- * Phones: the picture comes first, as a wide banner, so it doesn't push the page down too far.
+ * Phones: the whole picture comes first, uncropped (up to 22rem wide).
  */
 export function PageArt({ small, large, children }: { small: string; large: string; children: ReactNode }) {
   return (

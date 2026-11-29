@@ -38,7 +38,7 @@ export function CommunitiesPage() {
         </p>
         <dl className="how__stats communities__stats">
           <div><dt>Communities</dt><dd>{ALL_COMMUNITIES.length}</dd></div>
-          <div><dt>With events on BuilderBee now</dt><dd>{withEvents}</dd></div>
+          <div><dt>With events now</dt><dd>{withEvents}</dd></div>
         </dl>
         <nav className="communities__jump" aria-label="Jump to a group">
           {COMMUNITY_GROUPS.map((g, i) => (
