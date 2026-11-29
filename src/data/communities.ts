@@ -155,6 +155,12 @@ export const COMMUNITY_GROUPS: CommunityGroup[] = [
         about: 'Events and mentoring for women in data, analytics and business intelligence.',
         where: 'UK',
       },
+      {
+        name: 'Frontier Fellowship',
+        url: 'https://frontiertraining.co',
+        about: 'A free 12-week programme training women who’ve been locked out of tech as AI Deployment Consultants, with a live placement in a UK small business and career support.',
+        where: 'London and North West England',
+      },
     ],
   },
   {
