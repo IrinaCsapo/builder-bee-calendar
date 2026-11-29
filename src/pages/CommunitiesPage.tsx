@@ -7,8 +7,8 @@ import './HowItWorksPage.css';
 import { NewsletterSignup } from '../components/NewsletterSignup/NewsletterSignup';
 import './CommunitiesPage.css';
 import { PageArt } from '../components/PageArt/PageArt';
-import artSmall from '../assets/illustrations/hive-600.webp';
-import artLarge from '../assets/illustrations/hive-1000.webp';
+import artSmall from '../assets/illustrations/bees-together-600.webp';
+import artLarge from '../assets/illustrations/bees-together-1000.webp';
 
 // One hero-lab colour per group
 export const GROUP_COLOURS = ['#7B00DA', '#FF6600', '#0006FA', '#21B700', '#FE06E5', '#009BE9'];
