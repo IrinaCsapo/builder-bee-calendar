@@ -1,7 +1,7 @@
 /* About: builds on the How it works styles (HowItWorksPage.css) with an intro bee, the story with
    founder cards, a "scattered → one list" picture and three value cards. */
 
-/* ---- Intro with a big pixel bee ---- */
+/* ---- Intro with a big pixel bee (also used by the Subscribed page; Submit uses the bee) ---- */
 .about__intro { display: grid; gap: var(--space-6); align-items: center; }
 @media (min-width: 56rem) { .about__intro { grid-template-columns: minmax(0, 1fr) 18rem; } }
 .about__intro h1 {
@@ -21,6 +21,8 @@
 }
 @media (min-width: 56rem) { .about__bee-tile { display: grid; } }
 .about__bee { width: 62%; transform: rotate(-12deg); }
+/* About itself: the hive illustration sits beside the intro instead (PageArt) */
+.about__intro.about__intro--art { display: block; }
 
 /* ---- Story and founders ---- */
 .about__story { display: grid; gap: var(--space-6); align-items: start; }

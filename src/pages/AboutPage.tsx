@@ -2,7 +2,9 @@ import { ArrowRightIcon, ArrowUpRightIcon } from '@heroicons/react/20/solid';
 import { CodeBracketIcon, LockClosedIcon, PlusCircleIcon } from '@heroicons/react/24/outline';
 import { useDocumentTitle } from '../lib/useDocumentTitle';
 import { FOUNDERS, REPO_URL } from '../lib/site';
-import { PixelBee } from '../components/PixelBee/PixelBee';
+import { PageArt } from '../components/PageArt/PageArt';
+import artSmall from '../assets/illustrations/hive-600.webp';
+import artLarge from '../assets/illustrations/hive-1000.webp';
 import logo from '../assets/builderbee-logo.svg';
 import './HowItWorksPage.css';
 import { NewsletterSignup } from '../components/NewsletterSignup/NewsletterSignup';
@@ -17,19 +19,16 @@ export function AboutPage() {
 
   return (
     <div className="container how about">
-      <header className="about__intro">
-        <div>
+      <PageArt small={artSmall} large={artLarge}>
+        <header className="about__intro about__intro--art">
           <p className="how__kicker">About</p>
           <h1>Welcome to the hive</h1>
           <p className="how__lede">
             One place to find hackathons and tech events for women and non-binary builders, so you can find something
             to join this month in under 30 seconds.
           </p>
-        </div>
-        <div className="about__bee-tile" aria-hidden="true">
-          <PixelBee className="about__bee" />
-        </div>
-      </header>
+        </header>
+      </PageArt>
 
       <section className="how__section about__story" aria-labelledby="about-why">
         <div>
