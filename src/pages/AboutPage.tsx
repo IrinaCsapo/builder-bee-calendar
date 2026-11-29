@@ -3,8 +3,8 @@ import { CodeBracketIcon, LockClosedIcon, PlusCircleIcon } from '@heroicons/reac
 import { useDocumentTitle } from '../lib/useDocumentTitle';
 import { FOUNDERS, REPO_URL } from '../lib/site';
 import { PageArt } from '../components/PageArt/PageArt';
-import artSmall from '../assets/illustrations/hive-600.webp';
-import artLarge from '../assets/illustrations/hive-1000.webp';
+import artSmall from '../assets/illustrations/hive-garden-600.webp';
+import artLarge from '../assets/illustrations/hive-garden-1000.webp';
 import logo from '../assets/builderbee-logo.svg';
 import './HowItWorksPage.css';
 import irina160 from '../assets/founders/irina-160.webp';
