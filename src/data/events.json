@@ -3727,5 +3727,31 @@
     "registration_url": "https://luma.com/s97qc5j5",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/q6/0f167f1b-8f5e-491c-b79c-0fdd226b1160.png",
     "source": "https://luma.com/s97qc5j5"
+  },
+  {
+    "id": "build-it-ship-it-post-it-2026",
+    "title": "Build It, Ship It, Post It",
+    "organiser": "Riza, sponsored by Lovable",
+    "event_type": "Buildathon",
+    "format": "Online",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "timezone": "UTC",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "A free three-hour online buildathon for women getting into AI. Mostly early-career women and students. Complete beginners genuinely welcome.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "perks": [
+      "Free credits"
+    ],
+    "perks_detail": "1 month of Lovable Pro (100 credits) for every participant. 40 places, host approval required; exact start time emailed to registrants",
+    "registration_url": "https://luma.com/27b7n78z",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/ti/a1d2de61-6976-4384-a2be-c198e85f819f.png",
+    "source": "https://luma.com/27b7n78z"
   }
 ]
