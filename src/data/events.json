@@ -3753,5 +3753,28 @@
     "registration_url": "https://luma.com/27b7n78z",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/ti/a1d2de61-6976-4384-a2be-c198e85f819f.png",
     "source": "https://luma.com/27b7n78z"
+  },
+  {
+    "id": "pyladiescon-2026",
+    "title": "PyLadiesCon 2026",
+    "organiser": "PyLadies",
+    "event_type": "Conference",
+    "format": "Online",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-07",
+    "timezone": "UTC",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [],
+    "audience": "The global online conference of PyLadies, the international group helping more women become active in the Python community. Everyone is welcome, and prior experience is not required.",
+    "level": "All levels",
+    "cost": "Free",
+    "perks": [
+      "Mentoring"
+    ],
+    "perks_detail": "Talks, hands-on tutorials and workshops, open source sprints (first-timers welcome) and panels, in six languages across time zones",
+    "registration_url": "https://pretix.eu/pyladiescon/2026/",
+    "source": "https://2026.conference.pyladies.com/en/"
   }
 ]
