@@ -1,3 +1,4 @@
+- 2026-11-30: added 4 (searches: 15, of which 7 gaming/arts). Skipped: networking dinners/parties/office hours/panels (Audacious, Woven, Fierce, Women in AI, Plain x Vercel, She Builds Boston, Toast), Mujeres en Tech + Stripe (no description), WDAI Test Drive Thursdays (date unclear), Women in Design Conference and Tech Sales Bootcamp (sales funnels), AI for Women in Real Estate (niche, paid), Glam Jam III (not women-specific), no 2027 women game jams or arts hackathons announced yet.
 # Event scout log
 
 One line per daily run, newest first. The scout writes this itself (see `docs/event-scout.md`, step 5).

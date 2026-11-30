@@ -3629,5 +3629,103 @@
     "registration_url": "https://luma.com/xh4cj04a",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/q0/37380a84-667b-42dc-9db2-e15f2fed85e7.png",
     "source": "https://luma.com/xh4cj04a"
+  },
+  {
+    "id": "buildtogether-portfolio-office-hours-wdai-2026-12",
+    "title": "BuildTogetHER: Portfolio Website & Digital Business Card (Office Hours)",
+    "organiser": "Women Defining AI",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-11",
+    "timezone": "America/Los_Angeles",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women Defining AI community; BuildTogetHER sessions for women building websites and ideas with AI",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/women-iwqo",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/api-uploads/pe/30032dcf-9456-4df4-aec1-2ca0fed9e4b9.jpg",
+    "source": "https://luma.com/women-iwqo",
+    "perks": [
+      "Mentoring"
+    ],
+    "perks_detail": "The BuildTogetHER team on hand to help"
+  },
+  {
+    "id": "wdai-show-dont-tell-dec-2026",
+    "title": "Show, Don't Tell - December 2026",
+    "organiser": "Women Defining AI",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-17",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women Defining AI community: members share actionable AI use cases and workflows",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/women-xb4w",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/api-uploads/y6/e6447891-05fc-4d53-9e5e-f884f49411e0.jpg",
+    "source": "https://luma.com/women-xb4w"
+  },
+  {
+    "id": "women-non-binary-hack-night-sudoroom-oakland-2026-11",
+    "title": "Women & Non Binary Hack and do whatever night",
+    "organiser": "Sudo Room",
+    "event_type": "Meetup",
+    "format": "In person",
+    "start_date": "2026-11-30",
+    "end_date": "2026-11-30",
+    "timezone": "America/Los_Angeles",
+    "city": "Oakland",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Sudo Room, 549 48th St",
+    "lat": 37.8044,
+    "lng": -122.2712,
+    "themes": [
+      "Hardware"
+    ],
+    "audience": "Friendly each one teach one Monday evenings with women and non-binary folks",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/866voka2",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/event-covers/kr/8071c8dc-6a0d-4008-84be-4e5f6385ea35.jpg",
+    "source": "https://luma.com/866voka2"
+  },
+  {
+    "id": "naia-night-ki-lernen-unter-frauen-berlin-2026",
+    "title": "NaiA Night - KI lernen unter Frauen",
+    "organiser": "NaiA",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-01",
+    "timezone": "Europe/Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "region": "Europe",
+    "venue": "Café Anna Blume, Kollwitzstraße 83",
+    "lat": 52.52,
+    "lng": 13.405,
+    "themes": [
+      "AI"
+    ],
+    "audience": "12 Plätze. Lernen nur unter Frauen.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://luma.com/s97qc5j5",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/q6/0f167f1b-8f5e-491c-b79c-0fdd226b1160.png",
+    "source": "https://luma.com/s97qc5j5"
   }
 ]
