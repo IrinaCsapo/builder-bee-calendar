@@ -5,10 +5,15 @@ name: Weekly email
 # Run it by hand from the Actions tab: "test" sends only to BREVO_TEST_EMAILS.
 
 on:
-  # Mondays at 7am London time. GitHub's schedule only knows UTC, and London is UTC+0 in winter and UTC+1 in
-  # summer, so it starts at both 06:02 and 07:02 UTC; the script sends only once it's 7am or later in London.
-  # 09:17 UTC is a backup in case GitHub skips a run (it did on 23 Nov 2026). The script checks Brevo first
-  # and never sends a second email on the same day.
+  # Main trigger: the event scout's commit every morning (about 07:06 UK time). GitHub's own timer turned out to be
+  # unreliable for this repo (it dropped every Monday run on 23 and 30 Nov 2026), but pushes start jobs at once.
+  # On a push, the job only goes ahead on Mondays (London time), so the email goes out right after Monday's scout
+  # run, with that morning's new events in it.
+  push:
+    branches: [main]
+  # Backups, in case the scout doesn't run: Mondays at 06:02, 07:02 and 09:17 UTC (London is UTC+0 in winter and
+  # UTC+1 in summer). Whatever starts it, the script sends only on Monday from 7am London time, and checks Brevo
+  # first so it never sends a second email on the same day.
   schedule:
     - cron: '2 6 * * 1'
     - cron: '2 7 * * 1'
@@ -32,16 +37,28 @@ concurrency:
 jobs:
   digest:
     runs-on: ubuntu-latest
+    # Pushes happen every day: the first step stops everything else unless it's Monday in London
+    # (the script checks again before sending)
     steps:
+      - name: Only on Mondays (for pushes)
+        id: day
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] && [ "$(TZ=Europe/London date +%u)" != "1" ]; then
+            echo "Not Monday in London. Nothing to do."; echo "go=no" >> "$GITHUB_OUTPUT"
+          else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
+        if: steps.day.outputs.go == 'yes'
         with:
           fetch-depth: 0          # "new this week" compares with events.json from 7 days ago
       - uses: actions/setup-node@v4
+        if: steps.day.outputs.go == 'yes'
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+        if: steps.day.outputs.go == 'yes'
       - name: Send the weekly email
+        if: steps.day.outputs.go == 'yes'
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           BREVO_LIST_ID: ${{ vars.BREVO_LIST_ID }}
@@ -55,7 +72,7 @@ jobs:
             npx tsx scripts/weekly-digest.ts --test
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "check" ]; then
             npx tsx scripts/weekly-digest.ts --scheduled --check
-          elif [ "${{ github.event_name }}" = "schedule" ]; then
+          elif [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "push" ]; then
             npx tsx scripts/weekly-digest.ts --scheduled
           else
             npx tsx scripts/weekly-digest.ts

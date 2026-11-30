@@ -5,7 +5,7 @@
 //   npx tsx scripts/weekly-digest.ts --test                  sends it only to BREVO_TEST_EMAILS
 //   npx tsx scripts/weekly-digest.ts                         sends it to the whole list
 //   npx tsx scripts/weekly-digest.ts --scheduled [--check]   the Monday job (--check only reports, sends nothing): sends to the whole list only if it's
-//                                                            7am or later in London and nothing went out today
+//                                                            Monday, 7am or later in London, and nothing went out today
 //
 // Needs (GitHub secrets / variables): BREVO_API_KEY, BREVO_LIST_ID, and for --test BREVO_TEST_EMAILS
 // (comma-separated). "New this week" compares events.json with its version from 7 days ago in git,
@@ -202,7 +202,12 @@ if (checkOnly) {
 }
 
 if (scheduled) {
-  // GitHub runs the schedule at two UTC times (see the workflow); send only from 7am London time onwards
+  // Started by the scout's morning push (every day) or GitHub's timer: only Mondays, from 7am London time
+  const londonDay = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'long' }).format(new Date());
+  if (londonDay !== 'Monday') {
+    console.log(`It's ${londonDay} in London. The weekly email only goes out on Mondays.`);
+    process.exit(0);
+  }
   const londonHour = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
   if (londonHour < 7) {
     console.log(`It's ${londonHour}:00 in London, before 7am. Not sending yet.`);
