@@ -1,3 +1,4 @@
+- 2026-12-01: added 2 (searches: 15, of which 7 gaming/arts). Skipped: Girls Game Jam 2026 Taiwan (full, waitlist), DevConverge LATAM HER (open to all), Women in Design Conference 2027 (UX bootcamp sales pitch), networking/social/holiday events, WISE London and Women in Gaming Malta meetups (social), Django Girls pages with 2026 dates only, no 2027 women game jams announced yet.
 - 2026-11-30: added 4 (searches: 15, of which 7 gaming/arts). Skipped: networking dinners/parties/office hours/panels (Audacious, Woven, Fierce, Women in AI, Plain x Vercel, She Builds Boston, Toast), Mujeres en Tech + Stripe (no description), WDAI Test Drive Thursdays (date unclear), Women in Design Conference and Tech Sales Bootcamp (sales funnels), AI for Women in Real Estate (niche, paid), Glam Jam III (not women-specific), no 2027 women game jams or arts hackathons announced yet.
 # Event scout log
 

@@ -3776,5 +3776,47 @@
     "perks_detail": "Talks, hands-on tutorials and workshops, open source sprints (first-timers welcome) and panels, in six languages across time zones",
     "registration_url": "https://pretix.eu/pyladiescon/2026/",
     "source": "https://2026.conference.pyladies.com/en/"
+  },
+  {
+    "id": "experience-advantage-ai-workshop-women-founders-2026",
+    "title": "The Experience Advantage: AI Workshop for Women Founders (No Tech Needed)",
+    "organiser": "AI Power Women x Worth Building",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-03",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women founders who know their customers well. No coding experience or finished idea needed",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://www.eventbrite.co.uk/e/the-experience-advantage-ai-workshop-for-women-founders-no-tech-needed-tickets-2005668683022",
+    "source": "https://www.eventbrite.co.uk/e/the-experience-advantage-ai-workshop-for-women-founders-no-tech-needed-tickets-2005668683022"
+  },
+  {
+    "id": "ai-for-women-in-real-estate-deal-analysis-assistant-2026",
+    "title": "AI for Women in Real Estate: Build Your Own Deal Analysis Assistant",
+    "organiser": "Zen Real Estate Group",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "A live, hands-on AI masterclass designed exclusively for women",
+    "level": "Beginner friendly",
+    "cost": "Paid",
+    "registration_url": "https://www.eventbrite.com/e/ai-for-women-in-real-estate-build-your-own-deal-analysis-assistant-tickets-2005291142789",
+    "source": "https://www.eventbrite.com/e/ai-for-women-in-real-estate-build-your-own-deal-analysis-assistant-tickets-2005291142789"
   }
 ]
