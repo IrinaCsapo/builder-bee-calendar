@@ -3841,5 +3841,113 @@
     "registration_url": "https://luma.com/9m1pbmp2",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/2o/c3b4ea0f-c883-44e0-8e4c-a4bd5df5a9d7.png",
     "source": "https://luma.com/9m1pbmp2"
+  },
+  {
+    "id": "claude-for-women-who-build-limassol-2026",
+    "title": "Limassol | Claude for Women Who Build — AI meetup",
+    "organiser": "Valentina Gyske (DanceProof)",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "timezone": "Asia/Nicosia",
+    "city": "Limassol",
+    "country": "Cyprus",
+    "region": "Europe",
+    "venue": "The Garden, Georgiou a48, Germasogeia",
+    "lat": 34.6786,
+    "lng": 33.0413,
+    "themes": [
+      "AI"
+    ],
+    "audience": "A morning for women in Limassol — dancers, creators, founders and anyone running a small business — who want to use AI in real life. No technical background needed.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://luma.com/s8n2gpzq",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/u8/09ba2885-efc7-42ca-8f67-a9e714b7a508.jpg",
+    "source": "https://luma.com/s8n2gpzq"
+  },
+  {
+    "id": "paris-wimlds-61-helsing-2026",
+    "title": "61. Paris Women in Machine Learning & Data Science @Helsing",
+    "organiser": "WiMLDS Paris",
+    "event_type": "Meetup",
+    "format": "In person",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-14",
+    "timezone": "Europe/Paris",
+    "city": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "venue": "4 Rue de Marivaux",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women and gender minorities in machine learning and data science (all genders may attend).",
+    "level": "All levels",
+    "cost": "Free",
+    "perks": [
+      "Food & drinks"
+    ],
+    "perks_detail": "Cocktail and networking sponsored by Helsing",
+    "registration_url": "https://luma.com/yo5l9kgs",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/gz/e2f39ebf-e626-4821-8bdc-aabd0d62f255.png",
+    "source": "https://luma.com/yo5l9kgs"
+  },
+  {
+    "id": "devin-ladies-who-tech-dubai-2026",
+    "title": "Devin presents: Ladies Who Tech",
+    "organiser": "Third Social Club x Cognition",
+    "event_type": "Meetup",
+    "format": "In person",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "timezone": "Asia/Dubai",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "region": "Asia",
+    "venue": "Tania's Teahouse",
+    "lat": 25.2048,
+    "lng": 55.2708,
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women building, shipping and shaping tech in Dubai: engineers, product and data leads, designers, founders. All comfort levels with AI and code. Host approval required.",
+    "level": "All levels",
+    "cost": "Free",
+    "perks": [
+      "Food & drinks"
+    ],
+    "perks_detail": "Coffee, karak tea and a grazing table on arrival",
+    "registration_url": "https://luma.com/gwk4foha",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/6c/32825b02-9c39-4ae9-b859-a6c703384ee8.png",
+    "source": "https://luma.com/gwk4foha"
+  },
+  {
+    "id": "pyladies-rivers-python-workshop-2027",
+    "title": "PyLadies Rivers In-Person Python Workshop",
+    "organiser": "PyLadies Rivers",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2027-02-12",
+    "end_date": "2027-02-13",
+    "timezone": "Africa/Lagos",
+    "city": "Port Harcourt",
+    "country": "Nigeria",
+    "region": "Africa",
+    "lat": 4.8156,
+    "lng": 7.0498,
+    "themes": [],
+    "audience": "Free, mentor-led Python workshop for beginner women and girls in Rivers State. 30 places, no prior coding experience required.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "perks": [
+      "Mentoring"
+    ],
+    "perks_detail": "Mentor-led, about one mentor for every 7 to 8 participants",
+    "registration_url": "https://pyladies-rivers.github.io/website/#workshop",
+    "source": "https://pyladies-rivers.github.io/website/"
   }
 ]
