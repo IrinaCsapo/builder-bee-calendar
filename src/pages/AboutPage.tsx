@@ -61,12 +61,20 @@ export function AboutPage() {
                 <span className="about__role">Co-founder</span>
                 <span className="about__title">{f.title}</span>
               </span>
-              {f.linkedin && (
-                <a className="about__linkedin" href={f.linkedin} target="_blank" rel="noopener noreferrer">
-                  LinkedIn <ArrowUpRightIcon className="icon" aria-hidden="true" />
-                  <span className="visually-hidden"> ({f.name}, opens in a new tab)</span>
-                </a>
-              )}
+              <span className="about__links">
+                {f.portfolio && (
+                  <a className="about__linkedin" href={f.portfolio} target="_blank" rel="noopener noreferrer">
+                    Portfolio <ArrowUpRightIcon className="icon" aria-hidden="true" />
+                    <span className="visually-hidden"> ({f.name}’s design portfolio, opens in a new tab)</span>
+                  </a>
+                )}
+                {f.linkedin && (
+                  <a className="about__linkedin" href={f.linkedin} target="_blank" rel="noopener noreferrer">
+                    LinkedIn <ArrowUpRightIcon className="icon" aria-hidden="true" />
+                    <span className="visually-hidden"> ({f.name}, opens in a new tab)</span>
+                  </a>
+                )}
+              </span>
             </li>
           ))}
         </ul>

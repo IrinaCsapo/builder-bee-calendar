@@ -27,6 +27,7 @@ export const FOUNDERS = [
   {
     name: 'Irina',
     linkedin: 'https://www.linkedin.com/in/irinacsapo/',
+    portfolio: 'https://irinacsapo.co.uk',
     title: 'Product Designer | AI | UX | UI | Artist | Maker of Delightful Things',
   },
   {
