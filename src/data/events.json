@@ -3949,5 +3949,37 @@
     "perks_detail": "Mentor-led, about one mentor for every 7 to 8 participants",
     "registration_url": "https://pyladies-rivers.github.io/website/#workshop",
     "source": "https://pyladies-rivers.github.io/website/"
+  },
+  {
+    "id": "ai-innovation-challenge-maternal-family-wellbeing-2027",
+    "title": "AI Innovation Challenge for Maternal & Family Wellbeing",
+    "organiser": "Microsoft, Madrona and NEA",
+    "event_type": "Hackathon",
+    "format": "In person",
+    "start_date": "2027-02-22",
+    "end_date": "2027-02-24",
+    "timezone": "America/Los_Angeles",
+    "city": "Mountain View",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Microsoft Silicon Valley Campus",
+    "lat": 37.3861,
+    "lng": -122.0839,
+    "themes": [
+      "AI",
+      "Health"
+    ],
+    "audience": "People inspired to build better solutions for maternal and family wellbeing: founders, startups, students, researchers, clinicians and professionals with an idea they're ready to pursue. Teams of 2 to 5, and individuals are welcome. No healthcare or coding experience needed individually.",
+    "level": "All levels",
+    "cost": "Free",
+    "deadline": "2027-01-08",
+    "perks": [
+      "Mentoring",
+      "Free credits"
+    ],
+    "perks_detail": "Apply by 8 January 2027 (up to 30 teams). Three days: kickoff and build, mentoring from Microsoft and industry experts, then Demo Day in front of investors and healthcare leaders. Azure credits. Free for selected teams; travel and accommodation not covered",
+    "registration_url": "https://www.madrona.com/ai-innovation-challenge/",
+    "image_url": "https://www.madrona.com/wp-content/uploads/maternal-family-challenge/assets/social-portrait.webp",
+    "source": "https://www.madrona.com/ai-innovation-challenge/"
   }
 ]
