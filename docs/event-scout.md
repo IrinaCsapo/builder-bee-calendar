@@ -29,7 +29,15 @@ Include an event only if **all** of these are true:
   groups, or an organiser whose stated mission is gender diversity in tech. **Also counts:** an event
   that celebrates women and takes place on or around International Women's Day (8 March), e.g. an
   IWD build day or hackathon, even if the page doesn't say "women only"; quote its IWD wording in
-  `audience`. A general event with a diversity statement does **not** count.
+  `audience`. **Also counts (femtech and health):** a tech or building event (hackathon, buildathon,
+  build challenge, workshop, bootcamp, pitch night, conference) whose focus is women's health or
+  family life, even when it's open to everyone. We assume most people taking part are women. Look for
+  words like femtech, women's health, maternal, pregnancy, fertility, menopause, menstrual, family,
+  parenting, caregiving, mental wellbeing or mental health, and healthcare. Tag it `Health` (plus
+  `AI` etc. if it fits), and quote the organiser's words about who can take part in `audience`, so
+  nobody is misled. It still has to be about building or learning a tech skill: health talks, wellness
+  sessions, yoga, support groups and networking don't count.
+  A general event with a diversity statement does **not** count.
 - **Open to join:** public registration or application. Leave out sold-out/waitlist-only, invite-only,
   members-only and private events, and closed dinners or receptions.
 - **When:** hasn't ended and starts within the next 6 months.
@@ -121,6 +129,11 @@ search that returned nothing new. Mix:
   Unlock Her Tech, Women Defining AI, We Create.
 - **Meetup** (Eventbrite is covered by the script above, but add your own searches when useful): "women in tech", "women who code", "women in marketing", "women in design",
   "women in games", "women in gaming", "game jam women", "women creative coding".
+- **Femtech and health (every run, at least 2 of your searches)**: hackathons, build challenges and
+  workshops about women's health, maternal and family wellbeing, mental wellbeing and healthcare. Search
+  for things like `femtech hackathon 2027`, `women's health hackathon`, `maternal health hackathon`,
+  `healthcare AI hackathon`, `mental health hackathon`, `site:devpost.com women's health`,
+  `site:luma.com femtech`, `site:luma.com health hackathon`.
 - **Gaming & arts hackathons (every run, at least 4 of your searches)**: game jams and gaming or arts
   hackathons for women and non-binary people. A game jam counts as a `Hackathon`. Tag gaming ones
   `Gaming` and art, music, film, creative-coding or generative-art ones `Arts`. Search for things like:
