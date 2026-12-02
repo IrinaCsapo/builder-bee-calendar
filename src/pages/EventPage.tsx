@@ -106,7 +106,8 @@ export function EventPage({ id }: { id: string }) {
           </ul>
 
           <div className="event-hero__cta">
-            <a className="event-hero__register hive-hover" href={event.registration_url} target="_blank" rel="noopener noreferrer">
+            <a className="event-hero__register hive-hover" href={event.registration_url} target="_blank" rel="noopener noreferrer"
+              data-register={event.id} data-register-title={event.title} data-register-from="Event page">
               {hasEnded ? 'See the organiser’s page' : 'Register'}
               <ArrowUpRightIcon className="icon" aria-hidden="true" />
               <span className="visually-hidden"> for {event.title} on the organiser’s site (opens in a new tab)</span>

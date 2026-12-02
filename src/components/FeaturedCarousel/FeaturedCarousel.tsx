@@ -78,7 +78,8 @@ export function FeaturedCarousel({ events }: { events: CalendarEvent[] }) {
             </p>
             <p className="featured__desc">{event.audience}</p>
             <div className="featured__actions">
-              <a className="featured__cta hive-hover" href={event.registration_url} target="_blank" rel="noopener noreferrer">
+              <a className="featured__cta hive-hover" href={event.registration_url} target="_blank" rel="noopener noreferrer"
+                data-register={event.id} data-register-title={event.title} data-register-from="Home page">
                 Register <ArrowUpRightIcon className="icon" aria-hidden="true" />
                 <span className="visually-hidden"> for {event.title} on the organiser's site (opens in a new tab)</span>
               </a>
