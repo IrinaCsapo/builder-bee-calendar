@@ -32,16 +32,19 @@ export function startAnalytics() {
   window.addEventListener('routechange', send);
   window.addEventListener('popstate', send);
 
-  // Clicks on "Register" (links marked data-register="<event id>") are counted as a "Register" event in
-  // Umami, with the event's id, title and where on the site it was clicked. This is how we see whether
-  // people go on to sign up, since registering happens on the organiser's site.
+  // Clicks on anything marked data-track="<name>" are counted as that event in Umami, with every
+  // data-track-<key>="<value>" on it as the event's details. In use:
+  //   "Register"              event, title, from (Home page or Event page)
+  //   "Add to calendar"       calendar (Google, Outlook, Apple, Microsoft 365), event, title
+  //   "Subscribe to calendar" calendar (the whole BuilderBee calendar, on /subscribe)
+  // Registering and saving happen on other sites, so the click is the only thing we can see.
   document.addEventListener('click', (e) => {
-    const link = (e.target as Element | null)?.closest<HTMLAnchorElement>('a[data-register]');
-    if (!link) return;
-    umami()?.track('Register', {
-      event: link.dataset.register ?? '',
-      title: (link.dataset.registerTitle ?? '').slice(0, 80),
-      from: link.dataset.registerFrom ?? '',
-    });
+    const el = (e.target as Element | null)?.closest<HTMLElement>('[data-track]');
+    if (!el?.dataset.track) return;
+    const data: Record<string, string> = {};
+    for (const [key, value] of Object.entries(el.dataset)) {
+      if (key.startsWith('track') && key !== 'track' && value) data[key.slice(5).toLowerCase()] = value.slice(0, 80);
+    }
+    umami()?.track(el.dataset.track, data);
   });
 }

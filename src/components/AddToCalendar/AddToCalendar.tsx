@@ -28,22 +28,22 @@ export function AddToCalendar({ event }: { event: CalendarEvent }) {
       <p className="add-to-calendar__label" id="add-to-calendar-label">Add to your calendar</p>
       <ul className="add-to-calendar__options" aria-labelledby="add-to-calendar-label">
         <li>
-          <a className="add-to-calendar__option" href={googleCalendarUrl(event, pageUrl)} target="_blank" rel="noopener noreferrer">
+          <a className="add-to-calendar__option" href={googleCalendarUrl(event, pageUrl)} target="_blank" rel="noopener noreferrer" data-track="Add to calendar" data-track-calendar="Google" data-track-event={event.id} data-track-title={event.title}>
             Google{opens}
           </a>
         </li>
         <li>
-          <a className="add-to-calendar__option" href={outlookCalendarUrl(event, pageUrl)} target="_blank" rel="noopener noreferrer">
+          <a className="add-to-calendar__option" href={outlookCalendarUrl(event, pageUrl)} target="_blank" rel="noopener noreferrer" data-track="Add to calendar" data-track-calendar="Outlook" data-track-event={event.id} data-track-title={event.title}>
             Outlook{opens}
           </a>
         </li>
         <li>
-          <button type="button" className="add-to-calendar__option" onClick={download}>
+          <button type="button" className="add-to-calendar__option" onClick={download} data-track="Add to calendar" data-track-calendar="Apple" data-track-event={event.id} data-track-title={event.title}>
             Apple
           </button>
         </li>
         <li>
-          <a className="add-to-calendar__option" href={outlookCalendarUrl(event, pageUrl, true)} target="_blank" rel="noopener noreferrer">
+          <a className="add-to-calendar__option" href={outlookCalendarUrl(event, pageUrl, true)} target="_blank" rel="noopener noreferrer" data-track="Add to calendar" data-track-calendar="Microsoft 365" data-track-event={event.id} data-track-title={event.title}>
             Microsoft 365<span className="visually-hidden"> (work or school Outlook, opens in a new tab)</span>
           </a>
         </li>

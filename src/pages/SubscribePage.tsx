@@ -47,6 +47,7 @@ export function SubscribePage() {
           <li key={app.name}>
             {/* webcal: links open the calendar app itself, so no new tab for those */}
             <a className="subscribe__app hive-hover hive-hover--on-light" href={app.href}
+              data-track="Subscribe to calendar" data-track-calendar={app.name}
               {...(app.href.startsWith('webcal:') ? {} : { target: '_blank', rel: 'noopener noreferrer' })}>
               <CalendarDaysIcon className="icon" aria-hidden="true" />
               <span>
@@ -63,7 +64,8 @@ export function SubscribePage() {
       <p>Most calendar apps can subscribe to a link (look for “Add calendar”, “From URL” or “Subscribe”). Use this one:</p>
       <div className="subscribe__link">
         <code>{FEED}</code>
-        <button type="button" className="subscribe__copy hive-hover hive-hover--on-light" onClick={copy}>
+        <button type="button" className="subscribe__copy hive-hover hive-hover--on-light" onClick={copy}
+          data-track="Subscribe to calendar" data-track-calendar="Copied the link">
           <LinkIcon className="icon" aria-hidden="true" /> Copy link
         </button>
       </div>
