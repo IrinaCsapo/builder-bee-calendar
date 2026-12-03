@@ -4080,5 +4080,30 @@
     "registration_url": "https://luma.com/lyay0x0p",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/event-covers/jb/af6627da-111c-40d2-b5d8-3d67e48e545c.jpg",
     "source": "https://luma.com/lyay0x0p"
+  },
+  {
+    "id": "surface-live-ai-experience-designer-babe-2027",
+    "title": "Surface: Live AI Experience",
+    "organiser": "Designer Babe x Barclays",
+    "event_type": "Meetup",
+    "format": "In person",
+    "start_date": "2027-02-18",
+    "end_date": "2027-02-18",
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "themes": [
+      "AI",
+      "Design"
+    ],
+    "audience": "An evening of live AI demos and creative-systems talks from Designer Babe, with Barclays. Invitation-only with limited places: request one on Luma (host approval).",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/weoao7ag",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/nv/51266be1-ed88-453f-b001-74c1f24c9721.png",
+    "source": "https://luma.com/weoao7ag"
   }
 ]
