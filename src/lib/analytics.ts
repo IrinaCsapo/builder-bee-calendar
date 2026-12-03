@@ -6,6 +6,12 @@ type Umami = {
 };
 const umami = () => (window as unknown as { umami?: Umami }).umami;
 
+/** Counts a named event in Umami (does nothing on localhost, where Umami isn't loaded). Values are cut to 80 characters. */
+export function trackEvent(name: string, data: Record<string, string> = {}) {
+  const short = Object.fromEntries(Object.entries(data).map(([k, v]) => [k, v.slice(0, 80)]));
+  umami()?.track(name, short);
+}
+
 /**
  * Loads Umami (cookieless, anonymous visit counts) on the live site only.
  * We send each page view ourselves (auto-tracking is off) so that changing filters,
@@ -37,6 +43,7 @@ export function startAnalytics() {
   //   "Register"              event, title, from (Home page or Event page)
   //   "Add to calendar"       calendar (Google, Outlook, Apple, Microsoft 365), event, title
   //   "Subscribe to calendar" calendar (the whole BuilderBee calendar, on /subscribe)
+  // The weekly email signup is counted separately, as "Subscribe to email" (see lib/newsletter.ts).
   // Registering and saving happen on other sites, so the click is the only thing we can see.
   document.addEventListener('click', (e) => {
     const el = (e.target as Element | null)?.closest<HTMLElement>('[data-track]');
@@ -45,6 +52,6 @@ export function startAnalytics() {
     for (const [key, value] of Object.entries(el.dataset)) {
       if (key.startsWith('track') && key !== 'track' && value) data[key.slice(5).toLowerCase()] = value.slice(0, 80);
     }
-    umami()?.track(el.dataset.track, data);
+    trackEvent(el.dataset.track, data);
   });
 }

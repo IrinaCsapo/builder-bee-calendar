@@ -19,7 +19,7 @@ const FORMAT_ICON = { Online: ComputerDesktopIcon, 'In person': UserGroupIcon, H
  */
 export function NewsletterSignup({ heading = 'Get new events every Monday' }: { heading?: string }) {
   const id = useId();
-  const { email, setEmail, state, submit, enabled } = useNewsletterSignup();
+  const { email, setEmail, state, submit, enabled } = useNewsletterSignup('Newsletter box');
   const preview = useMemo(() => getUpcoming(allEvents).slice(0, 3), []);
   if (!enabled) return null;
 

@@ -66,7 +66,7 @@ export function Hero({ onBrowse, featured, variant = 'live' }: HeroProps) {
     and Submit is in the menu). Renders nothing if the signup form isn't set up. */
 function HeroSubscribe() {
   const id = useId();
-  const { email, setEmail, state, submit, enabled } = useNewsletterSignup();
+  const { email, setEmail, state, submit, enabled } = useNewsletterSignup('Hero');
   if (!enabled) return null;
   if (state === 'done') {
     return (
