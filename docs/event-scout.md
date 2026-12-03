@@ -213,7 +213,7 @@ Follow `src/types/event.ts` exactly (allowed values are listed there; the README
    each added event (title, date, city/online, source URL), then `git push origin main`.
    If the push is rejected because `main` moved, `git pull --rebase origin main`, build again, and push.
 5. Pushing to `main` deploys the site automatically.
-6. **Every run leaves a commit.** Add one line to the top of the list in `docs/scout-log.md`:
+6. **Every run leaves a commit.** Add one line to `docs/scout-log.md`, as the first item of the list: below the `# Event scout log` title and the sentence under it, directly above the previous run's line (never above the title):
    `- YYYY-MM-DD: added N (searches: S). Skipped: <short reasons>`. Include it in the events commit.
    If you found nothing new, commit only the log with the message `Event scout: no new events (YYYY-MM-DD)`
    and push, so it's visible on GitHub that the scout ran.
