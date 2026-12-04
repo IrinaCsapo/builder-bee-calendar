@@ -4105,5 +4105,54 @@
     "registration_url": "https://luma.com/weoao7ag",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/nv/51266be1-ed88-453f-b001-74c1f24c9721.png",
     "source": "https://luma.com/weoao7ag"
+  },
+  {
+    "id": "biruh-enat-womens-tech-innovation-hackathon-2026",
+    "title": "Biruh-Enat Women's Tech Innovation Hackathon 2026",
+    "organiser": "UN Women, Enat Bank, MoLS and MiNT (hosted at ALX Ethiopia)",
+    "event_type": "Hackathon",
+    "format": "In person",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "timezone": "Africa/Addis_Ababa",
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "region": "Africa",
+    "lat": 9.0301,
+    "lng": 38.74,
+    "themes": [
+      "Social impact"
+    ],
+    "audience": "Women innovators and developers building technology-driven solutions against gender-based violence (16 Days of Activism).",
+    "level": "All levels",
+    "cost": "Free",
+    "prize": "500,000 ETB in prizes",
+    "registration_url": "https://luma.com/2c4acxsz",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/h2/4ad446a3-3e8d-43b6-9f8d-6e72790906d8.png",
+    "source": "https://luma.com/2c4acxsz"
+  },
+  {
+    "id": "naia-night-ki-lernen-unter-frauen-2026",
+    "title": "NaiA Night: KI lernen unter Frauen",
+    "organiser": "NaiA",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "timezone": "Europe/Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "region": "Europe",
+    "lat": 52.52,
+    "lng": 13.405,
+    "themes": [
+      "AI"
+    ],
+    "audience": "Learning AI among women only (\"Nur unter Frauen lernen\"). 8 places; no prior knowledge needed; sign-up needs host approval.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://luma.com/mpnmblon",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/q6/0f167f1b-8f5e-491c-b79c-0fdd226b1160.png",
+    "source": "https://luma.com/mpnmblon"
   }
 ]
