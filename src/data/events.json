@@ -4272,5 +4272,48 @@
     "registration_url": "https://luma.com/8srvs5cu",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/event-covers/fv/e0012d90-5f2c-402b-bb29-d6a850867e9e.png",
     "source": "https://luma.com/8srvs5cu"
+  },
+  {
+    "id": "women-non-binary-hack-night-oakland-2026-12",
+    "title": "Women & Non Binary Hack and do whatever night (Oakland)",
+    "organiser": "Romy Ilano at sudoroom",
+    "event_type": "Meetup",
+    "format": "In person",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-14",
+    "timezone": "America/Los_Angeles",
+    "city": "Oakland",
+    "country": "United States",
+    "region": "North America",
+    "lat": 37.8044,
+    "lng": -122.2712,
+    "themes": [],
+    "audience": "Friendly each-one-teach-one Monday evenings with women and non-binary folks; free form, teach a class if you'd like.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://luma.com/wdvr46ec",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/event-covers/kr/8071c8dc-6a0d-4008-84be-4e5f6385ea35.jpg",
+    "source": "https://luma.com/wdvr46ec"
+  },
+  {
+    "id": "agentic-ai-masterclass-women-only-2027",
+    "title": "Agentic AI Masterclass (Women Only): From Prompts to Autonomous Agents",
+    "organiser": "Women Love AI",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-08",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women-only practical 90-minute live masterclass on plug-and-play AI agents. No coding needed.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://www.eventbrite.com/e/agentic-ai-masterclass-women-only-from-prompts-to-autonomous-agents-tickets-2005861203857",
+    "source": "https://www.eventbrite.com/e/agentic-ai-masterclass-women-only-from-prompts-to-autonomous-agents-tickets-2005861203857"
   }
 ]
