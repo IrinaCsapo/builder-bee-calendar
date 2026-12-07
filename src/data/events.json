@@ -4315,5 +4315,100 @@
     "cost": "Free",
     "registration_url": "https://www.eventbrite.com/e/agentic-ai-masterclass-women-only-from-prompts-to-autonomous-agents-tickets-2005861203857",
     "source": "https://www.eventbrite.com/e/agentic-ai-masterclass-women-only-from-prompts-to-autonomous-agents-tickets-2005861203857"
+  },
+  {
+    "id": "women-in-clode-personal-brand-website-2027",
+    "title": "Women in Clode: Design Your Personal Brand & Portfolio Website with AI (Virtual Build)",
+    "organiser": "Women in Clode",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-02-25",
+    "end_date": "2027-02-25",
+    "timezone": "Asia/Singapore",
+    "city": "",
+    "country": "",
+    "region": "Asia",
+    "themes": [
+      "AI",
+      "Design",
+      "No-code"
+    ],
+    "audience": "Women in Singapore or Singaporean ladies who want an online presence; no coding or design background needed",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://luma.com/2ave8aeh",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/vj/cab413da-d900-45f9-a436-7ab41f155118.png",
+    "source": "https://luma.com/2ave8aeh"
+  },
+  {
+    "id": "willa-hire-your-first-ai-employee-2027",
+    "title": "Hire Your First AI Employee: A Hands-On Workshop to Plan and Build Your Own",
+    "organiser": "Willa (Women Innovating, Learning, and Leading in AI)",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-01-18",
+    "end_date": "2027-01-18",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Willa is where women go to keep up with AI",
+    "level": "All levels",
+    "cost": "Paid",
+    "registration_url": "https://luma.com/a13uu6jt",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/7l/416a5827-51da-45e3-accf-c84c91301311.png",
+    "source": "https://luma.com/a13uu6jt"
+  },
+  {
+    "id": "django-girls-innsbruck-2027",
+    "title": "Django Girls Innsbruck",
+    "organiser": "Django Girls",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2027-02-20",
+    "end_date": "2027-02-20",
+    "timezone": "Europe/Vienna",
+    "city": "Innsbruck",
+    "country": "Austria",
+    "region": "Europe",
+    "lat": 47.2692,
+    "lng": 11.4041,
+    "themes": [],
+    "audience": "Free programming workshop for women+ who are new to programming",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "deadline": "2027-01-30",
+    "perks": [
+      "Food & drinks"
+    ],
+    "perks_detail": "Food is provided",
+    "registration_url": "https://djangogirls.org/en/innsbruck/",
+    "image_url": "https://djangogirls.org/uploads/stock_pictures/picture30.jpg",
+    "source": "https://djangogirls.org/en/innsbruck/"
+  },
+  {
+    "id": "wict-upgrade-your-business-workflow-online-2027",
+    "title": "Upgrade Your Business Workflow (Online)",
+    "organiser": "Women in Creative Technologies (WiCT)",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-02-16",
+    "end_date": "2027-02-16",
+    "timezone": "Australia/Adelaide",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Practical workshop for women business owners exploring AI and digital tools",
+    "level": "All levels",
+    "cost": "Paid",
+    "registration_url": "https://events.humanitix.com/upgrade-your-business-workflow-online",
+    "image_url": "https://images.humanitix.com/i/5a341bfa-6197-4cc0-8d48-bf2717ccbebf.jpg@seo-500.jpg",
+    "source": "https://events.humanitix.com/upgrade-your-business-workflow-online"
   }
 ]
