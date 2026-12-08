@@ -18,6 +18,10 @@ print(len(d),'events'); [print(e['id'], e['start_date'], e['registration_url']) 
 
 Check every candidate against `/tmp/known.txt` **as soon as you find it**, before spending time verifying
 it. An event already listed is not a find: don't count it, move on.
+The same event can have two links: Luma gives every event a short code (`luma.com/uqnwcyzq`) and some hosts
+add a custom name (`luma.com/signaturesite`) that opens the same page. So a different link is not enough:
+if an event already listed has the same date and the same city (or is online) with a similar title or the
+same organiser, treat it as the same event and skip it, unless the official pages clearly show two separate events.
 
 ## 1. What counts
 
