@@ -31,6 +31,8 @@
   background: #fff;
   font-size: var(--text-sm);
 }
+/* Cost: paid events get the paid colour (peach) with the price; free stays white */
+.featured__pill--paid { background: var(--color-paid); }
 .featured__title {
   font-family: var(--font-display);
   font-weight: 400;

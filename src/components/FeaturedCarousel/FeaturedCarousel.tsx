@@ -67,6 +67,10 @@ export function FeaturedCarousel({ events }: { events: CalendarEvent[] }) {
           <div className="featured__text">
             <div className="featured__top">
               <p className="featured__pill">{event.format}</p>
+              <p className={`featured__pill${event.cost === 'Free' ? '' : ' featured__pill--paid'}`}>
+                <span className="visually-hidden">Cost: </span>
+                {event.cost === 'Free' ? 'Free' : event.price ? `Paid · ${event.price}` : 'Paid'}
+              </p>
               <p className="featured__organiser"><span className="visually-hidden">Organised by </span>{event.organiser}</p>
             </div>
             <h3 className="featured__title">
