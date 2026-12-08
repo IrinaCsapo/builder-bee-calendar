@@ -4410,5 +4410,86 @@
     "registration_url": "https://events.humanitix.com/upgrade-your-business-workflow-online",
     "image_url": "https://images.humanitix.com/i/5a341bfa-6197-4cc0-8d48-bf2717ccbebf.jpg@seo-500.jpg",
     "source": "https://events.humanitix.com/upgrade-your-business-workflow-online"
+  },
+  {
+    "id": "ladies-who-vibe-code-austin-2026",
+    "title": "Ladies who Vibe Code: Austin",
+    "organiser": "Ladies Who Vibe Code",
+    "event_type": "Meetup",
+    "format": "In person",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "timezone": "America/Chicago",
+    "city": "Austin",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Lazarus Brewing Co. East 6th, 1902 E 6th St",
+    "lat": 30.2672,
+    "lng": -97.7431,
+    "themes": [
+      "AI"
+    ],
+    "audience": "A cozy working session for Austin-based women who want to build things",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/be7666en",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/gallery-images/hr/3d329cc3-5c02-4d98-aeed-88ca07985f05",
+    "source": "https://luma.com/be7666en"
+  },
+  {
+    "id": "women-heilbronn-women-who-build-2026",
+    "title": "Women Who Build | Give(a)Go x Lovable",
+    "organiser": "Give(a)Go",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-11",
+    "timezone": "Europe/Berlin",
+    "city": "Heilbronn",
+    "country": "Germany",
+    "region": "Europe",
+    "venue": "Bildungscampus 1",
+    "lat": 49.1409,
+    "lng": 9.2205,
+    "themes": [
+      "AI",
+      "No-code"
+    ],
+    "audience": "An evening builder session where women design, build and publish their own personal portfolio website",
+    "level": "All levels",
+    "cost": "Free",
+    "perks": [
+      "Free credits",
+      "Mentoring"
+    ],
+    "perks_detail": "100 free Lovable credits per participant; mentors nearby to help",
+    "registration_url": "https://luma.com/signaturesite",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/api-uploads/ty/51a2d3d7-e939-4c66-a7bd-fb09425a826a.png",
+    "source": "https://luma.com/signaturesite"
+  },
+  {
+    "id": "women-non-binary-hack-night-oakland-2027-01",
+    "title": "Women & Non Binary Hack and do whatever night",
+    "organiser": "Sudo Room",
+    "event_type": "Meetup",
+    "format": "In person",
+    "start_date": "2027-01-11",
+    "end_date": "2027-01-11",
+    "timezone": "America/Los_Angeles",
+    "city": "Oakland",
+    "country": "United States",
+    "region": "North America",
+    "venue": "sudoroom, 549 48th St",
+    "lat": 37.8044,
+    "lng": -122.2712,
+    "themes": [
+      "Hardware"
+    ],
+    "audience": "Each one teach one Monday evenings with women and non-binary folks",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://luma.com/a613ivl5",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/event-covers/kr/8071c8dc-6a0d-4008-84be-4e5f6385ea35.jpg",
+    "source": "https://luma.com/a613ivl5"
   }
 ]
