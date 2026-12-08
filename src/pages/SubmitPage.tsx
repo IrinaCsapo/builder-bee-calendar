@@ -2,7 +2,7 @@ import { ArrowRightIcon, ArrowUpRightIcon, CheckIcon } from '@heroicons/react/20
 import { ClockIcon, GiftIcon, LockClosedIcon, UserIcon } from '@heroicons/react/24/outline';
 import { useEffect, useRef, useState } from 'react';
 import { useDocumentTitle } from '../lib/useDocumentTitle';
-import { SUBMIT_FORM_URL, SUBMISSIONS_URL, TALLY_FORM_ID } from '../lib/site';
+import { SUBMIT_FORM_URL, TALLY_FORM_ID } from '../lib/site';
 import { PixelBee } from '../components/PixelBee/PixelBee';
 import './HowItWorksPage.css';
 import './AboutPage.css';
@@ -104,10 +104,7 @@ export function SubmitPage() {
                 <LockClosedIcon className="icon" aria-hidden="true" />
                 <span>
                   <strong>We never sell your data or give it to anyone else.</strong> See our{' '}
-                  <a href="/privacy">privacy policy</a>. Prefer GitHub?{' '}
-                  <a href={SUBMIT_FORM_URL} target="_blank" rel="noopener noreferrer">
-                    Use the GitHub form<span className="visually-hidden"> (opens in a new tab)</span>
-                  </a>.
+                  <a href="/privacy">privacy policy</a>.
                 </span>
               </p>
             </>
@@ -154,11 +151,7 @@ export function SubmitPage() {
           <section className="submit__panel submit__panel--soft" aria-labelledby="submit-already">
             <h2 id="submit-already">Already sent one?</h2>
             <p>
-              {TALLY_FORM_ID && 'If you left your email, we’ll let you know when it’s live. '}
-              Submissions made on GitHub are{' '}
-              <a href={SUBMISSIONS_URL} target="_blank" rel="noopener noreferrer">
-                all listed there<span className="visually-hidden"> (opens in a new tab)</span>
-              </a>, with whether each has been added.
+              If you left your email, we’ll let you know when it’s live.
             </p>
           </section>
         </aside>
