@@ -191,6 +191,13 @@ Follow `src/types/event.ts` exactly (allowed values are listed there; the README
 - `level`: `Beginner friendly` only if the page says beginners/first-timers/no experience are welcome;
   `Advanced` if it says the event is for experienced or advanced participants; otherwise `All levels`
 - `cost`: `Free` only if the page or ticket data says it's free; otherwise `Paid`
+- `price` (paid events only): the ticket price exactly as the official page or ticket data shows it, with its
+  currency symbol, short: `"$59"`, `"€35"`, a range for several ticket types (`"$39–$79"`), or `"From ₹3,540"`
+  when the page says "from" or "onwards". On Luma, read `ticket_info.price` and `ticket_types` in `__NEXT_DATA__`
+  (cents ÷ 100); on Eventbrite, `lowPrice`/`highPrice` (round to whole amounts). Never guess or convert currencies.
+  If a paid event's price isn't public anywhere (for example "book a call to find out"), leave the event out
+  and note it in the log: we only list paid events whose price is stated publicly. The one exception is a
+  conference whose page says when ticket prices will be published: list it as `Paid` without `price`.
 - `deadline`: the registration/application deadline if the page states one (YYYY-MM-DD)
 - `prize`: only if the page states a prize (prize pool, cash, credits, funding), in a few words as the organiser
   puts it, e.g. `$10,000 in prizes` or `€5,000 + mentoring`. Leave it out otherwise.

@@ -974,6 +974,7 @@
     "audience": "Come build alongside women who are learning, experimenting, and putting AI to work",
     "level": "Beginner friendly",
     "cost": "Paid",
+    "price": "$39–$79",
     "perks": [
       "Mentoring"
     ],
@@ -1079,6 +1080,7 @@
     "audience": "Willa is where 1,042+ women go to keep up with AI",
     "level": "Beginner friendly",
     "cost": "Paid",
+    "price": "$59",
     "registration_url": "https://luma.com/get-organized-for-2027-codex-dashboard",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/vg/e9bee175-e19b-4b0c-af52-d9b0429b6a57.jpg",
     "source": "https://luma.com/get-organized-for-2027-codex-dashboard"
@@ -1102,6 +1104,7 @@
     "audience": "Asia's largest gathering of women and allies, building the future of technology",
     "level": "All levels",
     "cost": "Paid",
+    "price": "From ₹3,540",
     "perks": [
       "Job opportunities",
       "Food & drinks"
@@ -1162,6 +1165,7 @@
     "audience": "open to any women identifying individual who wants to learn how to do more with AI",
     "level": "All levels",
     "cost": "Paid",
+    "price": "$69",
     "perks": [
       "Free credits",
       "Mentoring",
@@ -1218,6 +1222,7 @@
     "audience": "a global community of female-identifying and nonbinary undergraduates",
     "level": "Beginner friendly",
     "cost": "Paid",
+    "price": "$34–$87",
     "perks": [
       "Mentoring"
     ],
@@ -1245,6 +1250,7 @@
     "audience": "inspired and motivated college women to pursue careers in computing",
     "level": "All levels",
     "cost": "Paid",
+    "price": "$199–$340",
     "deadline": "2027-02-01",
     "perks": [
       "Travel support",
@@ -1273,6 +1279,7 @@
     "audience": "Designed for women in tech, with a priority on early careers and soon-to-graduate female STEM students",
     "level": "All levels",
     "cost": "Paid",
+    "price": "€35",
     "perks": [
       "Food & drinks"
     ],
@@ -1395,6 +1402,7 @@
     "audience": "Women learning and sharing practical AI (Willa community)",
     "level": "All levels",
     "cost": "Paid",
+    "price": "$59",
     "registration_url": "https://luma.com/your-ai-career-move",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/0v/07cb08bc-77b1-4946-bb6e-0c813a45dbd2.jpg",
     "source": "https://luma.com/your-ai-career-move"
@@ -1417,6 +1425,7 @@
     "audience": "Women learning and sharing practical AI (Willa community)",
     "level": "All levels",
     "cost": "Paid",
+    "price": "$59",
     "registration_url": "https://luma.com/ai-personal-brand",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/nt/3f858ea3-a48f-44b1-b5b9-9dd907501fe9.png",
     "source": "https://luma.com/ai-personal-brand"
@@ -2101,6 +2110,7 @@
     "audience": "Open to any women identifying individual who wants to learn how to do more with AI",
     "level": "Beginner friendly",
     "cost": "Paid",
+    "price": "$69–$119",
     "perks": [
       "Free credits",
       "Food & drinks"
@@ -2173,6 +2183,7 @@
     "audience": "Willa is where smart women keep up with AI",
     "level": "All levels",
     "cost": "Paid",
+    "price": "$59",
     "registration_url": "https://luma.com/prompt-to-passport",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/6t/72a5290d-2743-475c-80fe-4edc04684506.jpg",
     "source": "https://luma.com/prompt-to-passport"
@@ -3816,6 +3827,7 @@
     "audience": "A live, hands-on AI masterclass designed exclusively for women",
     "level": "Beginner friendly",
     "cost": "Paid",
+    "price": "$41",
     "registration_url": "https://www.eventbrite.com/e/ai-for-women-in-real-estate-build-your-own-deal-analysis-assistant-tickets-2005291142789",
     "source": "https://www.eventbrite.com/e/ai-for-women-in-real-estate-build-your-own-deal-analysis-assistant-tickets-2005291142789"
   },
@@ -4358,6 +4370,7 @@
     "audience": "Willa is where women go to keep up with AI",
     "level": "All levels",
     "cost": "Paid",
+    "price": "$59",
     "registration_url": "https://luma.com/a13uu6jt",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/7l/416a5827-51da-45e3-accf-c84c91301311.png",
     "source": "https://luma.com/a13uu6jt"
@@ -4406,7 +4419,7 @@
     ],
     "audience": "Practical workshop for women business owners exploring AI and digital tools",
     "level": "All levels",
-    "cost": "Paid",
+    "cost": "Free",
     "registration_url": "https://events.humanitix.com/upgrade-your-business-workflow-online",
     "image_url": "https://images.humanitix.com/i/5a341bfa-6197-4cc0-8d48-bf2717ccbebf.jpg@seo-500.jpg",
     "source": "https://events.humanitix.com/upgrade-your-business-workflow-online"

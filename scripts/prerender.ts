@@ -13,7 +13,7 @@
 // Each file is the normal app; the browser takes over as usual once it loads.
 
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
-import { perksOf, type CalendarEvent } from '../src/types/event';
+import { costLabel, perksOf, type CalendarEvent } from '../src/types/event';
 import { buildFeed } from '../src/lib/ics';
 import { ALL_COMMUNITIES, communitySlug } from '../src/data/communities';
 import { communityEvents } from '../src/lib/communityEvents';
@@ -95,7 +95,7 @@ function staticPage(main: string): string {
 
 function eventItems(list: CalendarEvent[]): string {
   if (!list.length) return '<p>No upcoming events here right now. New events are added every morning.</p>';
-  return `<ul>${list.map((e) => `<li><a href="/event/${e.id}">${esc(e.title)}</a>: ${esc(e.event_type)} by ${esc(e.organiser)}, ${dateRange(e.start_date, e.end_date)}, ${esc(place(e))}${e.cost === 'Free' ? ', free' : ''}</li>`).join('\n')}</ul>`;
+  return `<ul>${list.map((e) => `<li><a href="/event/${e.id}">${esc(e.title)}</a>: ${esc(e.event_type)} by ${esc(e.organiser)}, ${dateRange(e.start_date, e.end_date)}, ${esc(place(e))}${e.cost === 'Free' ? ', free' : e.price ? `, ${e.price}` : ''}</li>`).join('\n')}</ul>`;
 }
 
 function faqHtml(faq: Faq[]): string {
@@ -149,7 +149,7 @@ function eventDescription(e: CalendarEvent): string {
   const bits = [
     `${article} ${e.event_type.toLowerCase()} by ${e.organiser}`,
     `${dateRange(e.start_date, e.end_date)} · ${place(e)}`,
-    e.cost === 'Free' ? 'Free' : '',
+    e.cost === 'Free' ? 'Free' : e.price ? `Tickets ${e.price}` : '',
   ].filter(Boolean);
   const text = `${bits.join('. ')}. ${e.audience}`.trim();
   return text.length > 300 ? text.slice(0, 297).replace(/\s+\S*$/, '') + '…' : text;
@@ -197,7 +197,7 @@ for (const e of events) {
 <p>${dateRange(e.start_date, e.end_date)} · ${esc(place(e))}${e.venue ? ` · ${esc(e.venue)}` : ''}</p>
 <p>${esc(e.audience)}</p>
 ${perksOf(e).length ? `<p>What you get: ${perksOf(e).map(esc).join(', ')}${e.perks_detail ? `. ${esc(e.perks_detail)}` : ''}</p>` : ''}
-<p>${[e.level, e.cost, ...e.themes].map(esc).join(' · ')}${e.prize ? ` · Prize: ${esc(e.prize)}` : ''}${e.deadline ? ` · Register by ${dateRange(e.deadline, e.deadline)}` : ''}</p>
+<p>${[e.level, costLabel(e), ...e.themes].map(esc).join(' · ')}${e.prize ? ` · Prize: ${esc(e.prize)}` : ''}${e.deadline ? ` · Register by ${dateRange(e.deadline, e.deadline)}` : ''}</p>
 <p><a href="${esc(e.registration_url)}">Register on the organiser's site</a></p></article>
 <h2>More events like this</h2>${eventItems(similarEvents(e, events))}`,
   }));
@@ -383,7 +383,7 @@ ${GUIDES.map((g) => `- [${g.title}](${SITE}/guides/${g.slug}): ${g.description}`
 - [Calendar feed (iCal)](${SITE}/calendar.ics)
 
 ## Upcoming events
-${upcoming.map((e) => `- [${e.title}](${SITE}/event/${e.id}): ${e.event_type} by ${e.organiser}, ${dateRange(e.start_date, e.end_date)}, ${place(e)}${e.cost === 'Free' ? ', free' : ''}`).join('\n')}
+${upcoming.map((e) => `- [${e.title}](${SITE}/event/${e.id}): ${e.event_type} by ${e.organiser}, ${dateRange(e.start_date, e.end_date)}, ${place(e)}${e.cost === 'Free' ? ', free' : e.price ? `, ${e.price}` : ''}`).join('\n')}
 
 Contact: ${CONTACT_EMAIL}
 `);

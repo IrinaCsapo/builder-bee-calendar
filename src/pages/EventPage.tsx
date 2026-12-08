@@ -5,7 +5,7 @@ import {
   SparklesIcon, TicketIcon as TicketOutline, TrophyIcon, UserGroupIcon,
 } from '@heroicons/react/24/outline';
 import { allEvents } from '../lib/events';
-import { perksOf, type Perk } from '../types/event';
+import { costLabel, perksOf, type Perk } from '../types/event';
 import { formatFull, formatRange, todayISO } from '../lib/dates';
 import { getListHref } from '../lib/router';
 import { useDocumentTitle } from '../lib/useDocumentTitle';
@@ -90,7 +90,7 @@ export function EventPage({ id }: { id: string }) {
           <ul className="event-hero__tags" aria-label="Highlights">
             <li className="event-hero__tag event-hero__tag--type">{event.event_type}</li>
             <li className="event-hero__tag">{event.format}</li>
-            <li className={`event-hero__tag event-hero__tag--${event.cost === 'Free' ? 'free' : 'paid'}`}>{event.cost}</li>
+            <li className={`event-hero__tag event-hero__tag--${event.cost === 'Free' ? 'free' : 'paid'}`}>{costLabel(event)}</li>
             {event.level === 'Beginner friendly' && <li className="event-hero__tag">Beginner friendly</li>}
           </ul>
           <h1 className="event-hero__title">{event.title}</h1>
@@ -102,7 +102,7 @@ export function EventPage({ id }: { id: string }) {
               <time dateTime={event.start_date}>{formatRange(event.start_date, event.end_date)}</time>
             </li>
             <li><MapPinIcon className="icon" aria-hidden="true" />{place}</li>
-            <li><TicketIcon className="icon" aria-hidden="true" />{event.cost}</li>
+            <li><TicketIcon className="icon" aria-hidden="true" />{costLabel(event)}</li>
           </ul>
 
           <div className="event-hero__cta">
@@ -165,7 +165,7 @@ export function EventPage({ id }: { id: string }) {
                 </>
               )}
             </Fact>
-            <Fact icon={TicketOutline} term="Cost">{event.cost}</Fact>
+            <Fact icon={TicketOutline} term="Cost">{costLabel(event)}</Fact>
             <Fact icon={AcademicCapIcon} term="Level">{event.level}</Fact>
             <Fact icon={SparklesIcon} term="Themes">{event.themes.length ? event.themes.join(', ') : ''}</Fact>
           </dl>

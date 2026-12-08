@@ -1,5 +1,5 @@
 import { ArrowsRightLeftIcon, CalendarDaysIcon, ClockIcon, ComputerDesktopIcon, MapPinIcon, TrophyIcon, UserGroupIcon, GiftIcon } from '@heroicons/react/20/solid';
-import { perksOf, type CalendarEvent } from '../../types/event';
+import { costLabel, perksOf, type CalendarEvent } from '../../types/event';
 import { formatRange, formatDay, formatShortMonth } from '../../lib/dates';
 import { timeLeft } from '../../lib/timeLeft';
 import { EventImage } from '../EventImage/EventImage';
@@ -39,7 +39,7 @@ export function EventCard({ event, now, headingLevel = 3 }: EventCardProps) {
           <ClockIcon className="icon" aria-hidden="true" /> {left.label}
         </li>
         <li className="event-card__badge">{event.level}</li>
-        <li className={`event-card__badge event-card__badge--${event.cost === 'Free' ? 'free' : 'paid'}`}>{event.cost}</li>
+        <li className={`event-card__badge event-card__badge--${event.cost === 'Free' ? 'free' : 'paid'}`}>{costLabel(event)}</li>
         {perks.length > 0 && (
           <li className="event-card__badge event-card__badge--perk">
             <GiftIcon className="icon" aria-hidden="true" />

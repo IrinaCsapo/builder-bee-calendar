@@ -1,6 +1,6 @@
 // Builds an iCalendar (.ics) file in the browser, so no server is needed.
 // Works with Apple Calendar, Outlook and Google Calendar (via import).
-import type { CalendarEvent } from '../types/event';
+import { costLabel, type CalendarEvent } from '../types/event';
 
 // Text values must escape backslashes, semicolons, commas and newlines (RFC 5545 §3.3.11).
 const escapeText = (s: string) =>
@@ -34,7 +34,7 @@ const locationOf = (event: CalendarEvent) => event.format === 'Online'
 const descriptionOf = (event: CalendarEvent, pageUrl: string) => [
   `Organised by ${event.organiser}.`,
   `Who it's for: ${event.audience}`,
-  `${event.event_type} · ${event.format} · ${event.cost} · ${event.level}`,
+  `${event.event_type} · ${event.format} · ${costLabel(event)} · ${event.level}`,
   `Register: ${event.registration_url}`,
   `Times and details may change, so check the organiser's page.`,
   `Found on BuilderBee: ${pageUrl}`,

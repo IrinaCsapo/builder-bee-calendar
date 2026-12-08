@@ -12,7 +12,7 @@ const WE_LIST = [
   'Hackathons, buildathons, workshops, bootcamps, meetups, conferences and pitch nights',
   'Online, in person or hybrid, anywhere in the world',
   'For women and/or non-binary people in tech (allies welcome too)',
-  'Free or paid: we show the cost clearly',
+  'Free or paid. For paid events, the price must be public on your page, and we show it on the listing',
 ];
 
 // What happens after sending, in the hero-lab colours

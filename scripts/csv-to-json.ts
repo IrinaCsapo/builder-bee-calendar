@@ -48,7 +48,7 @@ const slugify = (s: string) =>
 
 const ORDER = [
   'id', 'title', 'organiser', 'event_type', 'format', 'start_date', 'end_date', 'timezone',
-  'city', 'country', 'region', 'venue', 'lat', 'lng', 'themes', 'audience', 'level', 'cost',
+  'city', 'country', 'region', 'venue', 'lat', 'lng', 'themes', 'audience', 'level', 'cost', 'price',
   'registration_url', 'deadline', 'image_url', 'source',
 ];
 const ALWAYS_PRESENT = new Set(['city', 'country', 'themes']); // required by the type even when empty

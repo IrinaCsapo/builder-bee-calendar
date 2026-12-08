@@ -2,7 +2,7 @@
 // and the event card with its black date tile. Tables and inline styles, so they hold up in Gmail,
 // Outlook and Apple Mail.
 
-import type { CalendarEvent } from '../src/types/event';
+import { costLabel, type CalendarEvent } from '../src/types/event';
 import { FOUNDERS } from '../src/lib/site';
 
 export const SITE = 'https://builderbee.club';
@@ -54,7 +54,7 @@ export function card(e: CalendarEvent, note = ''): string {
   const tags = [
     note ? pill(note, '#ffe3cc', '#ffe3cc') : '',
     pill(e.format, '#ffffff', '#e4e4e7'),
-    e.cost === 'Free' ? pill('Free', '#a3ffb8') : pill('Paid', '#ffe3cc'),
+    e.cost === 'Free' ? pill('Free', '#a3ffb8') : pill(costLabel(e), '#ffe3cc'),
     pill(e.event_type, '#f3e9ff', '#f3e9ff'),
   ].join('');
   const thumb = e.image_url

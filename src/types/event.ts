@@ -39,6 +39,7 @@ export interface CalendarEvent {
   audience: string;        // shown exactly as the organiser writes it
   level: Level;
   cost: Cost;
+  price?: string;          // paid events only: the ticket price as the organiser states it, short, e.g. "$59", "$39–$79", "From ₹3,540"
   registration_url: string;
   deadline?: string;       // ISO date
   prize?: string;          // short, as the organiser states it, e.g. "$10,000 in prizes"
@@ -46,6 +47,11 @@ export interface CalendarEvent {
   perks_detail?: string;   // the organiser's own words about them, short, e.g. "1 month of Lovable Pro, pizza"
   image_url?: string;
   source: string;          // where we found it, or "placeholder"
+}
+
+/** What an event costs, for display: "Free", the price (e.g. "$59"), or "Paid" when the price isn't known */
+export function costLabel(e: Pick<CalendarEvent, 'cost' | 'price'>): string {
+  return e.cost === 'Free' ? 'Free' : e.price || 'Paid';
 }
 
 /** An event's perks, with "Prizes" added when it states a prize */

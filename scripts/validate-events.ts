@@ -10,7 +10,7 @@ const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const KNOWN_FIELDS = new Set([
   'id', 'title', 'organiser', 'event_type', 'format', 'start_date', 'end_date', 'timezone',
-  'city', 'country', 'region', 'venue', 'lat', 'lng', 'themes', 'audience', 'level', 'cost',
+  'city', 'country', 'region', 'venue', 'lat', 'lng', 'themes', 'audience', 'level', 'cost', 'price',
   'registration_url', 'deadline', 'prize', 'perks', 'perks_detail', 'image_url', 'source',
 ]);
 
@@ -47,6 +47,11 @@ if (!Array.isArray(data)) {
     oneOf('region', REGIONS);
     oneOf('level', LEVELS);
     oneOf('cost', COSTS);
+    if (e.price !== undefined) {
+      if (typeof e.price !== 'string' || !/\d/.test(e.price) || e.price.length > 24)
+        fail('price must be short text with the amount, as the organiser states it, e.g. "$59" or "$39–$79"');
+      if (e.cost !== 'Paid') fail('price is only for paid events (cost "Paid")');
+    }
 
     if (!isDate(e.start_date)) fail('start_date must be an ISO date (YYYY-MM-DD)');
     if (!isDate(e.end_date)) fail('end_date must be an ISO date (YYYY-MM-DD)');
