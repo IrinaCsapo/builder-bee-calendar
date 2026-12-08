@@ -66,9 +66,6 @@ export function PrivacyPage() {
           Your email is optional. We use it to tell you when your event is live and, now and then, to get in touch
           about BuilderBee. We keep it until you ask us to delete it.
         </li>
-        <li>
-          If you submit through GitHub instead, your submission is a public GitHub issue under your GitHub username.
-        </li>
       </ul>
 
       <h2>Services we use</h2>

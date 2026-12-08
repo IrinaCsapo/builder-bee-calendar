@@ -34,7 +34,7 @@ export function CookiesPage() {
         that are needed for the form to work, such as keeping your answers while you fill it in. Tally explains
         this in its <a href="https://tally.so/help/privacy-policy" target="_blank" rel="noopener noreferrer">privacy
         policy<span className="visually-hidden"> (opens in a new tab)</span></a>. If you’d rather avoid it, you can
-        submit through GitHub instead.
+        email the event details to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> instead.
       </p>
 
       <h2>Fonts</h2>
