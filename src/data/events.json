@@ -4473,5 +4473,71 @@
     "registration_url": "https://luma.com/a613ivl5",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/event-covers/kr/8071c8dc-6a0d-4008-84be-4e5f6385ea35.jpg",
     "source": "https://luma.com/a613ivl5"
+  },
+  {
+    "id": "ai-for-women-40-workshop-2027-01-23",
+    "title": "AI for Women 40+: A Beginner-Friendly, Hands-On Workshop",
+    "organiser": "AY Productions Ltd",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-23",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "A hands-on AI workshop for women 40+. No experience needed",
+    "level": "Beginner friendly",
+    "cost": "Paid",
+    "price": "£35–£45",
+    "registration_url": "https://www.eventbrite.com/e/ai-for-women-40-a-beginner-friendly-hands-on-workshop-tickets-2005591456034",
+    "source": "https://www.eventbrite.com/e/ai-for-women-40-a-beginner-friendly-hands-on-workshop-tickets-2005591456034"
+  },
+  {
+    "id": "ai-for-women-40-workshop-2027-02-27",
+    "title": "AI for Women 40+: A Beginner-Friendly, Hands-On Workshop",
+    "organiser": "AY Productions Ltd",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-02-27",
+    "end_date": "2027-02-27",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "A hands-on AI workshop for women 40+. No experience needed",
+    "level": "Beginner friendly",
+    "cost": "Paid",
+    "price": "£35–£45",
+    "registration_url": "https://www.eventbrite.com/e/ai-for-women-40-a-beginner-friendly-hands-on-workshop-tickets-2005858766567",
+    "source": "https://www.eventbrite.com/e/ai-for-women-40-a-beginner-friendly-hands-on-workshop-tickets-2005858766567"
+  },
+  {
+    "id": "ai-for-women-40-workshop-2027-03-27",
+    "title": "AI for Women 40+: A Beginner-Friendly, Hands-On Workshop",
+    "organiser": "AY Productions Ltd",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-03-27",
+    "end_date": "2027-03-27",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "A hands-on AI workshop for women 40+. No experience needed",
+    "level": "Beginner friendly",
+    "cost": "Paid",
+    "price": "£35–£45",
+    "registration_url": "https://www.eventbrite.com/e/ai-for-women-40-a-beginner-friendly-hands-on-workshop-tickets-2005858788633",
+    "source": "https://www.eventbrite.com/e/ai-for-women-40-a-beginner-friendly-hands-on-workshop-tickets-2005858788633"
   }
 ]
