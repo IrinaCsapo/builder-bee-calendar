@@ -11,7 +11,7 @@ import './SubmitPage.css';
 const WE_LIST = [
   'Hackathons, buildathons, workshops, bootcamps, meetups, conferences and pitch nights',
   'Online, in person or hybrid, anywhere in the world',
-  'For women and/or non-binary people in tech (allies welcome too)',
+  'For women, non-binary and/or gender-diverse people in tech (allies welcome too)',
   'Free or paid. For paid events, the price must be public on your page, and we show it on the listing',
 ];
 
@@ -62,7 +62,7 @@ export function SubmitPage() {
         <p className="how__kicker">Submit an event</p>
         <h1>Know an event we’re missing?</h1>
         <p className="how__lede">
-          Hackathons, workshops, meetups: if it’s for women and non-binary builders, we’d love to list it. Tell us
+          Hackathons, workshops, meetups: if it’s for women, non-binary and gender-diverse builders, we’d love to list it. Tell us
           about it and we’ll add it to the calendar.
         </p>
         <ul className="submit__promises" aria-label="Good to know">

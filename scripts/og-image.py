@@ -1,5 +1,5 @@
 """
-Draws public/og-image-2.jpg (the old og-image.jpg is kept for links already shared), the 1200x630 picture shown when a BuilderBee link is shared (LinkedIn,
+Draws public/og-image-3.jpg (older og-image.jpg and og-image-2.jpg are kept for links already shared), the 1200x630 picture shown when a BuilderBee link is shared (LinkedIn,
 WhatsApp, Slack…), in the hero's style: white with the dotted honeycomb, "Find your next hackathon" with
 the purple word and underline, and two pixel bees. Reuses the drawing code of scripts/email-hero.py.
 
@@ -38,7 +38,7 @@ for text, y, fill in (('Find your next', 262, '#000000'), ('hackathon', 398, PUR
 
 # Subtitle
 small = eh.font(32, opsz=16)
-for i, line in enumerate(['Hackathons, workshops and meetups for women, non-binary', 'people and allies in tech. Online and around the world.']):
+for i, line in enumerate(['Hackathons, workshops and meetups for women, non-binary and', 'gender-diverse people in tech. Online and around the world.']):
     w = d.textlength(line, font=small)
     d.text(((W - w) / 2, 506 + i * 42), line, font=small, fill='#1a1a1a', anchor='ls')
 
@@ -48,6 +48,6 @@ b2 = eh.bee(eh.OPEN, 7, -28)
 img.alpha_composite(b1, (W - b1.width - 50, 30))
 img.alpha_composite(b2, (70, 300))   # left of the purple word
 
-out = HERE.parent / 'public' / 'og-image-2.jpg'   # new name whenever the design changes, so apps fetch it fresh
+out = HERE.parent / 'public' / 'og-image-3.jpg'   # new name whenever the design changes, so apps fetch it fresh
 img.convert('RGB').save(out, quality=88, optimize=True)
 print(out, f'{out.stat().st_size // 1024} KB')

@@ -81,7 +81,7 @@ function section(kicker: string, kickerBg: string, title: string, list: Calendar
 const total = fresh.length + closing.length + online.length;
 // The subject counts every new event, including new online ones shown in the first section
 const subject = allNew.length
-  ? `${allNew.length} new ${allNew.length === 1 ? 'event' : 'events'} for women and non-binary builders this week`
+  ? `${allNew.length} new ${allNew.length === 1 ? 'event' : 'events'} for women, non-binary and gender-diverse builders this week`
   : closing.length
     ? `Registration closing soon: ${closing[0].title}${closing.length > 1 ? ` and ${closing.length - 1} more` : ''}`
     : 'Online events coming up this fortnight';
@@ -123,7 +123,7 @@ const html = `<!doctype html>
       style="display:block;width:100%;max-width:600px;height:auto;border:0;font:400 28px/1.2 ${SERIF};color:#000"></a>
   </td></tr>
   <tr><td class="bb-pad" align="center" bgcolor="#ffffff" style="padding:2px 32px 6px">
-    <p style="margin:0 auto 22px;max-width:460px;font:400 17px/1.5 ${SANS};color:#000">Hackathons, buildathons, meetups and workshops for women, non-binary people and allies in tech. Online and around the world.</p>
+    <p style="margin:0 auto 22px;max-width:460px;font:400 17px/1.5 ${SANS};color:#000">Hackathons, buildathons, meetups and workshops for women, non-binary and gender-diverse people, and allies in tech. Online and around the world.</p>
     ${button(`${SITE}/`, 'Browse events', '#000000', '#ffffff')}${button(`${SITE}/submit`, 'Submit an event', '#ffffff', '#000000', '#000000')}
   </td></tr>
 
@@ -135,7 +135,7 @@ const html = `<!doctype html>
     <table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr>
       <td bgcolor="#a3ffb8" style="border-radius:20px;padding:24px">
         <h2 style="margin:0 0 6px;font:400 24px/1.2 ${SERIF};color:#000">Know an event we’re missing?</h2>
-        <p style="margin:0 0 16px;font:400 15px/1.5 ${SANS};color:#000">Hackathons, workshops, meetups: if it welcomes women and non-binary builders, we’d love to list it.</p>
+        <p style="margin:0 0 16px;font:400 15px/1.5 ${SANS};color:#000">Hackathons, workshops, meetups: if it welcomes women, non-binary and gender-diverse builders, we’d love to list it.</p>
         ${button(`${SITE}/submit`, 'Submit an event', '#000000', '#ffffff')}
       </td></tr></table>
   </td></tr>

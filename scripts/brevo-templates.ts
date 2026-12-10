@@ -68,7 +68,7 @@ const CONFIRM = {
     0,
     `<tr><td class="bb-pad" style="padding:8px 32px 12px">
       ${h1('One click and you’re in')}
-      ${p('You asked to get the <strong>BuilderBee weekly email</strong>: new hackathons, workshops and meetups for women, non-binary people and allies in tech, every Monday morning.')}
+      ${p('You asked to get the <strong>BuilderBee weekly email</strong>: new hackathons, workshops and meetups for women, non-binary and gender-diverse people, and allies in tech, every Monday morning.')}
       ${p('Please confirm it’s really you:')}
       ${button('{{ doubleoptin }}', 'Yes, send me the weekly email', '#7B00DA', '#ffffff')}
     </td></tr>
@@ -128,7 +128,7 @@ const WELCOME = {
       <table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr>
         <td bgcolor="#a3ffb8" style="border-radius:20px;padding:22px">
           <h2 style="margin:0 0 6px;font:400 24px/1.2 ${SERIF};color:#000">Know an event we’re missing?</h2>
-          <p style="margin:0 0 16px;font:400 15px/1.5 ${SANS};color:#000">If it welcomes women and non-binary builders, we’d love to list it. And if a friend would like this email, send them to builderbee.club/subscribe.</p>
+          <p style="margin:0 0 16px;font:400 15px/1.5 ${SANS};color:#000">If it welcomes women, non-binary and gender-diverse builders, we’d love to list it. And if a friend would like this email, send them to builderbee.club/subscribe.</p>
           ${button(`${SITE}/submit`, 'Submit an event', '#000000', '#ffffff')}
         </td></tr></table>
     </td></tr>`,

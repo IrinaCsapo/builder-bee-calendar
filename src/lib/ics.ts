@@ -108,7 +108,7 @@ export function buildFeed(events: CalendarEvent[], siteUrl: string): string {
   return calendar(
     [
       'X-WR-CALNAME:BuilderBee',
-      `X-WR-CALDESC:${escapeText(`Hackathons, buildathons, meetups and workshops for women, non-binary people and allies in tech. ${siteUrl}`)}`,
+      `X-WR-CALDESC:${escapeText(`Hackathons, buildathons, meetups and workshops for women, non-binary and gender-diverse people, and allies in tech. ${siteUrl}`)}`,
       'REFRESH-INTERVAL;VALUE=DURATION:PT12H',
       'X-PUBLISHED-TTL:PT12H',
     ],

@@ -20,13 +20,13 @@ Entries arrive in Tally (and, if you connect it, a Google Sheet or email). Add t
 | 6 | End date | Date | No | Help text: "Leave empty if it's one day" |
 | 7 | Where is it? | Multiple choice | Yes | Online, In person, Hybrid |
 | 8 | City and country | Short answer | No | Help text: "Skip for online events" |
-| 9 | Who is it for? | Long answer | Yes | Help text: "In the organiser's words, e.g. women and non-binary people in AI" |
+| 9 | Who is it for? | Long answer | Yes | Help text: "In the organiser's words, e.g. women, non-binary and gender-diverse people in AI" |
 | 10 | Is it free? | Multiple choice | Yes | Free, Paid |
 | 11 | Experience level | Multiple choice | No | Beginner friendly, All levels, Advanced |
 | 12 | Registration deadline | Date | No | |
 | 13 | Prizes | Short answer | No | Help text: "e.g. $5,000 prize pool" |
 | 14 | Your email | Email | No | Help text: "Only to tell you when it's live" |
-| 15 | This event is open to women and/or non-binary people | Checkbox | Yes | |
+| 15 | This event is open to women, non-binary and/or gender-diverse people | Checkbox | Yes | |
 
 3. **Settings:** turn on "Redirect on completion" only if you want; otherwise the default thank-you
    page is fine. Under Notifications, turn on "Self email notifications" so you hear about each entry.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Event scout helper: search Eventbrite and Luma directly for upcoming events for women and
-non-binary people in tech, and print the ones that aren't on BuilderBee yet.
+non-binary and gender-diverse people in tech, and print the ones that aren't on BuilderBee yet.
 
     python3 scripts/scout-search.py            # everything
     python3 scripts/scout-search.py eventbrite # one source only
@@ -45,7 +45,7 @@ EB_PLACES = [
 # Luma: search terms, run worldwide and then near each city (Luma ranks results by distance).
 LUMA_TERMS = [
     'women hackathon', 'women AI', 'women in tech', 'women coding', 'women build', 'women founders',
-    'women data', 'women design', 'women game jam', 'non-binary tech', 'female founders', 'she builds',
+    'women data', 'women design', 'women game jam', 'non-binary tech', 'gender diverse tech', 'female founders', 'she builds',
 ]
 LUMA_CITY_TERMS = ['women tech', 'women AI', 'women hackathon']
 LUMA_CITIES = {
@@ -64,7 +64,7 @@ class Blocked(Exception):
 # Keep only results whose title names the audience (search engines return lots of loosely related events).
 # Pass --all to see everything.
 AUDIENCE = re.compile(
-    r"\b(wom[ae]n|woman's|women's|female|femme|fem|girls?|ladies|lady|she|her|hers|sisters?|non-?binary|enby|"
+    r"\b(wom[ae]n|woman's|women's|female|femme|fem|girls?|ladies|lady|she|her|hers|sisters?|non-?binary|enby|gender[- ]?(?:diverse|expansive|queer)|genderqueer|"
     r"trans|queer|lgbt\w*|mujeres|mulheres|femmes|frauen|donne|wit|wim|wiai|wids|femhack\w*|\w*hers)\b",
     re.I)
 

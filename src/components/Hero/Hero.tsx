@@ -41,9 +41,8 @@ export function Hero({ onBrowse, featured, variant = 'live' }: HeroProps) {
             </span>
           </h1>
           <p className="hero__lede" data-bee-avoid>
-            Hackathons, buildathons, meetups and workshops for women, non-binary individuals, and allies across
-            the technology industry.
-            {' '}Online and around the world.
+            Hackathons, buildathons, meetups and workshops for women, non-binary and <span className="nowrap">gender-diverse</span> people, and allies
+            in tech. Online and around the world.
           </p>
           {variant === 'lab' ? <HeroSubscribe /> : (
             <div className="hero__actions" data-bee-avoid>

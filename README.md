@@ -1,6 +1,6 @@
 # BuilderBee
 
-A global calendar of hackathons and tech events for women and non-binary builders: hackathons, buildathons, meetups, conferences, workshops, bootcamps and pitch nights, online and in person.
+A global calendar of hackathons and tech events for women, non-binary and gender-diverse builders: hackathons, buildathons, meetups, conferences, workshops, bootcamps and pitch nights, online and in person.
 
 **Live site:** https://builderbee.club/
 
@@ -34,7 +34,7 @@ routine that follows [`docs/event-scout.md`](docs/event-scout.md) and pushes str
 You can still add events by hand:
 
 1. Someone fills in the [submission form](https://github.com/IrinaCsapo/builder-bee-calendar/issues/new?template=submit-event.yml). It creates a GitHub issue labelled `event-submission`.
-2. Check the event is real, upcoming, and open to women and non-binary builders.
+2. Check the event is real, upcoming, and open to women, non-binary and gender-diverse builders.
 3. Add it to [`src/data/events.json`](src/data/events.json). Copy an existing event and change the values. The form's fields have the same names as the JSON.
 4. Run `npm run validate`, commit and push. The site updates in a minute or two.
 5. Comment on the issue with the event link (`https://builderbee.club/event/<id>`) and close it.
@@ -87,8 +87,8 @@ npm run import-csv -- ~/Downloads/events.csv --merge   # add/update by id, keep 
 
 ## Add a community
 
-The Communities page (`/communities`) lists groups that run events for women, non-binary people and
-allies in tech. Add one to `src/data/communities.ts`: name, website, a one-line description, where they
+The Communities page (`/communities`) lists groups that run events for women, non-binary and
+gender-diverse people, and allies in tech. Add one to `src/data/communities.ts`: name, website, a one-line description, where they
 are, and optionally a `search` word that finds their events on BuilderBee.
 
 ## How deploys work

@@ -1,5 +1,5 @@
 /**
- * Groups and organisations that run events for women, non-binary people and allies in tech.
+ * Groups and organisations that run events for women, non-binary and gender-diverse people, and allies in tech.
  * Shown on the Communities page (/communities).
  *
  * To add one: pick a group, add an entry, and keep `about` short and in the organiser's own spirit.

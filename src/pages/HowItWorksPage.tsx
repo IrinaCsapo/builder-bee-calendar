@@ -20,7 +20,7 @@ type Icon = ComponentType<SVGProps<SVGSVGElement>>;
 const STEPS: { icon: Icon; colour: string; title: string; text: React.ReactNode }[] = [
   {
     icon: MagnifyingGlassIcon, colour: '#7B00DA', title: 'We look every morning',
-    text: 'Our event scout checks the calendars of groups that run events for women and non-binary people, and searches for new ones in every region.',
+    text: 'Our event scout checks the calendars of groups that run events for women, non-binary and gender-diverse people, and searches for new ones in every region.',
   },
   {
     icon: PencilSquareIcon, colour: '#FF6600', title: 'Or you tell us',
@@ -28,7 +28,7 @@ const STEPS: { icon: Icon; colour: string; title: string; text: React.ReactNode 
   },
   {
     icon: ShieldCheckIcon, colour: '#0006FA', title: 'We check it',
-    text: 'Every event must be real, upcoming, open to women and non-binary builders, with a registration link that works.',
+    text: 'Every event must be real, upcoming, open to women, non-binary and gender-diverse builders, with a registration link that works.',
   },
   {
     icon: RocketLaunchIcon, colour: '#21B700', title: 'It goes live',
@@ -59,7 +59,7 @@ export function HowItWorksPage() {
         <p className="how__kicker">How it works</p>
         <h1>Every event for women in tech, in one calendar</h1>
         <p className="how__lede">
-          BuilderBee gathers hackathons, workshops, meetups and conferences for women, non-binary people and allies in
+          BuilderBee gathers hackathons, workshops, meetups and conferences for women, non-binary and gender-diverse people, and allies in
           tech, online and around the world. Free, and no account needed.
         </p>
         <dl className="how__stats">

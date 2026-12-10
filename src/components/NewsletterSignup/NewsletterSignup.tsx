@@ -42,7 +42,7 @@ export function NewsletterSignup({ heading = 'Get new events every Monday' }: { 
         <p className="newsletter__kicker">The weekly email</p>
         <h2 id={`${id}-h`} className="newsletter__heading">{heading}</h2>
         <p className="newsletter__intro">
-          The latest hackathons, workshops and meetups for women, non-binary people and allies in tech, in one short
+          The latest hackathons, workshops and meetups for women, non-binary and gender-diverse people, and allies in tech, in one short
           email. Unsubscribe any time. We never sell your data.
         </p>
 

@@ -48,7 +48,7 @@ export function SubscribedPage() {
           <h1>You’re subscribed to the BuilderBee weekly email</h1>
           <p className="how__lede">
             Thanks for confirming! Every Monday morning you’ll get one short email with new hackathons, workshops and
-            meetups for women, non-binary people and allies in tech. Your first one arrives on{' '}
+            meetups for women, non-binary and gender-diverse people, and allies in tech. Your first one arrives on{' '}
             <strong>{nextMonday()}</strong>.
           </p>
         </div>

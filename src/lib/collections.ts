@@ -21,36 +21,36 @@ const C = { purple: '#7B00DA', orange: '#FF6600', blue: '#0006FA', pink: '#FE06E
 export const TOPICS: Collection[] = [
   {
     path: '/hackathons', kind: 'Topic', label: 'Hackathons', kicker: 'Hackathons', colour: C.purple,
-    heading: 'Hackathons and buildathons for women and non-binary builders',
-    title: 'Hackathons for women and non-binary people',
-    intro: 'Women-only and women and non-binary hackathons and buildathons, online and around the world. Build something in a weekend, meet your people, and maybe win a prize.',
+    heading: 'Hackathons and buildathons for women, non-binary and gender-diverse builders',
+    title: 'Hackathons for women, non-binary and gender-diverse people',
+    intro: 'Women-only and gender-inclusive hackathons and buildathons, online and around the world. Build something in a weekend, meet your people, and maybe win a prize.',
     match: (e) => e.event_type === 'Hackathon' || e.event_type === 'Buildathon',
   },
   {
     path: '/workshops', kind: 'Topic', label: 'Workshops', kicker: 'Workshops', colour: C.orange,
     heading: 'Tech workshops and bootcamps for women',
-    title: 'Tech workshops for women and non-binary people',
-    intro: 'Hands-on workshops and bootcamps for women and non-binary people: learn AI tools, coding, no-code and design, often free and beginner friendly.',
+    title: 'Tech workshops for women, non-binary and gender-diverse people',
+    intro: 'Hands-on workshops and bootcamps for women, non-binary and gender-diverse people: learn AI tools, coding, no-code and design, often free and beginner friendly.',
     match: (e) => e.event_type === 'Workshop' || e.event_type === 'Bootcamp',
   },
   {
     path: '/meetups', kind: 'Topic', label: 'Meetups', kicker: 'Meetups', colour: C.green,
     heading: 'Women in tech meetups',
     title: 'Women in tech meetups',
-    intro: 'Meetups, build nights and show-and-tells for women and non-binary people in tech, online and in cities around the world.',
+    intro: 'Meetups, build nights and show-and-tells for women, non-binary and gender-diverse people in tech, online and in cities around the world.',
     match: (e) => e.event_type === 'Meetup' || e.event_type === 'Pitch night',
   },
   {
     path: '/conferences', kind: 'Topic', label: 'Conferences', kicker: 'Conferences', colour: C.blue,
     heading: 'Women in tech conferences',
     title: 'Women in tech conferences',
-    intro: 'Conferences and summits for women and non-binary people in tech, data and AI.',
+    intro: 'Conferences and summits for women, non-binary and gender-diverse people in tech, data and AI.',
     match: (e) => e.event_type === 'Conference',
   },
   {
     path: '/online', kind: 'Topic', label: 'Online', kicker: 'Online', colour: C.sky,
     heading: 'Online tech events for women',
-    title: 'Online tech events for women and non-binary people',
+    title: 'Online tech events for women, non-binary and gender-diverse people',
     intro: 'Virtual hackathons, workshops and meetups you can join from anywhere. Hybrid events with an online option are included too.',
     match: (e) => e.format === 'Online' || e.format === 'Hybrid',
   },
@@ -58,21 +58,21 @@ export const TOPICS: Collection[] = [
     path: '/ai', kind: 'Topic', label: 'AI', kicker: 'AI', colour: C.pink,
     heading: 'AI events for women',
     title: 'AI events, workshops and hackathons for women',
-    intro: 'Learn and build with AI alongside other women and non-binary people: AI hackathons, hands-on workshops with tools like Claude and Lovable, and women in AI meetups.',
+    intro: 'Learn and build with AI alongside other women, non-binary and gender-diverse people: AI hackathons, hands-on workshops with tools like Claude and Lovable, and women in AI meetups.',
     match: (e) => e.themes.includes('AI'),
   },
   {
     path: '/free', kind: 'Topic', label: 'Free', kicker: 'Free', colour: C.green,
     heading: 'Free tech events for women',
-    title: 'Free tech events for women and non-binary people',
-    intro: 'Hackathons, workshops and meetups for women and non-binary people in tech that cost nothing to join.',
+    title: 'Free tech events for women, non-binary and gender-diverse people',
+    intro: 'Hackathons, workshops and meetups for women, non-binary and gender-diverse people in tech that cost nothing to join.',
     match: (e) => e.cost === 'Free',
   },
   {
     path: '/free-credits', kind: 'Topic', label: 'Free credits', kicker: 'Free credits', colour: C.pink,
     heading: 'Tech events for women with free AI credits',
     title: 'Tech events for women with free AI credits',
-    intro: 'Hackathons and workshops for women and non-binary people where you get free credits for tools like Lovable, Claude or ElevenLabs, so you can keep building after the event.',
+    intro: 'Hackathons and workshops for women, non-binary and gender-diverse people where you get free credits for tools like Lovable, Claude or ElevenLabs, so you can keep building after the event.',
     match: (e) => perksOf(e).includes('Free credits'),
   },
   {
@@ -85,8 +85,8 @@ export const TOPICS: Collection[] = [
   {
     path: '/gaming-and-arts', kind: 'Topic', label: 'Gaming & arts', kicker: 'Gaming & arts', colour: C.purple,
     heading: 'Game jams and creative tech events for women',
-    title: 'Game jams and creative tech events for women and non-binary people',
-    intro: 'Game jams, gaming meetups and art, music and creative coding hackathons for women and non-binary people.',
+    title: 'Game jams and creative tech events for women, non-binary and gender-diverse people',
+    intro: 'Game jams, gaming meetups and art, music and creative coding hackathons for women, non-binary and gender-diverse people.',
     match: (e) => e.themes.includes('Gaming') || e.themes.includes('Arts'),
   },
 ];
@@ -104,7 +104,7 @@ export const REGIONS: Collection[] = REGION_PAGES.map((r) => ({
   path: `/${r.slug}`, kind: 'Region', label: r.name, kicker: r.name, colour: r.colour,
   heading: `Women in tech events in ${r.name}`,
   title: `Women in tech events in ${r.name}`,
-  intro: `Hackathons, workshops and meetups for women and non-binary people in tech across ${r.name}.`,
+  intro: `Hackathons, workshops and meetups for women, non-binary and gender-diverse people in tech across ${r.name}.`,
   match: (e) => e.region === r.region,
 }));
 
@@ -125,7 +125,7 @@ export function cityCollections(events: CalendarEvent[]): Collection[] {
     heading: `Women in tech events in ${city}`,
     // People search "hackathons in new york" and "tech events in new york", so the title names both
     title: `Women in tech events in ${city}: hackathons, meetups, workshops`,
-    intro: `Hackathons, workshops and meetups for women and non-binary people in tech in ${city}${country && country !== city ? `, ${country}` : ''}.`,
+    intro: `Hackathons, workshops and meetups for women, non-binary and gender-diverse people in tech in ${city}${country && country !== city ? `, ${country}` : ''}.`,
     match: (e) => !!e.city && citySlug(e.city) === slug,
   }));
 }
@@ -144,7 +144,7 @@ export function countryCollections(events: CalendarEvent[]): Collection[] {
     path: `/country/${slug}`, kind: 'Country', label: country, kicker: country, colour: CITY_COLOURS[(i + 2) % CITY_COLOURS.length],
     heading: `Women in tech events in ${countryName(country)}`,
     title: `Women in tech events and hackathons in ${countryName(country)}`,
-    intro: `Hackathons, workshops, meetups and conferences for women and non-binary people in tech across ${countryName(country)}.`,
+    intro: `Hackathons, workshops, meetups and conferences for women, non-binary and gender-diverse people in tech across ${countryName(country)}.`,
     match: (e) => !!e.country && e.format !== 'Online' && citySlug(e.country) === slug,
   }));
 }
@@ -168,7 +168,7 @@ const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? o
 export function siteSummary(upcoming: CalendarEvent[]): string {
   const countries = new Set(upcoming.map((e) => e.country).filter(Boolean)).size;
   const online = upcoming.filter((e) => e.format !== 'In person').length;
-  return `BuilderBee lists ${plural(upcoming.length, 'upcoming event')} for women, non-binary people and allies in tech, ` +
+  return `BuilderBee lists ${plural(upcoming.length, 'upcoming event')} for women, non-binary and gender-diverse people, and allies in tech, ` +
     `${online} of them online and the rest in ${plural(countries, 'country', 'countries')}, checked and updated every day.`;
 }
 
@@ -187,7 +187,7 @@ export function collectionSummary(c: Collection, upcoming: CalendarEvent[]): str
   const list = upcoming.filter(c.match);
   if (!list.length) return `There are no upcoming ${noun(c)} on BuilderBee right now; new events are added every morning.`;
   const next = list[0];
-  return `BuilderBee lists ${list.length} upcoming ${noun(c)} for women and non-binary people in tech, updated daily. ` +
+  return `BuilderBee lists ${list.length} upcoming ${noun(c)} for women, non-binary and gender-diverse people in tech, updated daily. ` +
     `The next is ${next.title} on ${shortDate(next.start_date)} (${where(next)}).`;
 }
 
@@ -222,7 +222,7 @@ export function collectionFaq(c: Collection, upcoming: CalendarEvent[]): Faq[] {
   faq.push(
     {
       q: 'Who are these events for?',
-      a: 'Every event on BuilderBee is for women and/or non-binary people in tech (some also welcome allies). Each listing quotes the organiser’s own words about who it’s for, so check that before you register.',
+      a: 'Every event on BuilderBee is for women, non-binary and/or gender-diverse people in tech (some also welcome allies). Each listing quotes the organiser’s own words about who it’s for, so check that before you register.',
     },
     {
       q: 'How does BuilderBee find events?',

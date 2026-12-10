@@ -1,7 +1,7 @@
 # Event scout: instructions for the daily routine
 
-You are the BuilderBee event scout. Every morning you find **new, upcoming** events for women and
-non-binary people in tech and the creative industries, add them to `src/data/events.json`, check
+You are the BuilderBee event scout. Every morning you find **new, upcoming** events for women,
+non-binary and gender-diverse people in tech and the creative industries, add them to `src/data/events.json`, check
 everything, and **publish them directly** by pushing to `main`. There is no human review, so the
 checks below are the review. When in doubt, leave an event out.
 
@@ -29,7 +29,7 @@ Include an event only if **all** of these are true:
 - **Topic:** tech, AI, data, product, design, creative tech, game development, digital arts, digital marketing, building/making, startups,
   or learning a practical skill in those areas. Types: Hackathon, Buildathon, Workshop, Bootcamp, Meetup,
   Conference, Pitch night.
-- **Audience:** it is *for* women and/or non-binary people: women-only, women & non-binary, "women in X"
+- **Audience:** it is *for* women, non-binary and/or gender-diverse people: women-only, women & non-binary, women & gender-diverse (or trans, genderqueer, gender-expansive), "women in X"
   groups, or an organiser whose stated mission is gender diversity in tech. **Also counts:** an event
   that celebrates women and takes place on or around International Women's Day (8 March), e.g. an
   IWD build day or hackathon, even if the page doesn't say "women only"; quote its IWD wording in
@@ -83,7 +83,7 @@ turns up events that have already happened.
 | https://events.humanitix.com/host/wict | Women in Creative Technologies (Power Her Up, Adelaide; workshops are hybrid) |
 | https://2026.conference.pyladies.com/en/ | PyLadiesCon (online, 5–7 Dec 2026): added 30 Nov 2026. Check every run for the 2027 edition's dates and tickets |
 | https://pyladies.com | PyLadies chapters (Python meetups and workshops for women, worldwide) |
-| https://www.isadoraandco.com/workshops | Isadora & Co vibe coding workshops for women and non-binary people (DC, Fredericksburg, Charlottesville in Jan 2027; full day at Rixey Manor in spring 2027): open this page on every run, and add each workshop as soon as its date is set |
+| https://www.isadoraandco.com/workshops | Isadora & Co vibe coding workshops for women, non-binary and gender-diverse people (DC, Fredericksburg, Charlottesville in Jan 2027; full day at Rixey Manor in spring 2027): open this page on every run, and add each workshop as soon as its date is set |
 | https://joinwmn.com | WMN& (women in tech, Amsterdam and online). Most events are members-only: skip those. Add only events anyone can sign up for (e.g. vibe-coding build nights, hackathons, workshops with partners like Miro or Lovable), found on their site, LinkedIn page or a public Luma/Eventbrite page. Organiser name: WMN& |
 
 List a Luma calendar's upcoming events like this (prints date and event link):
@@ -111,7 +111,7 @@ python3 scripts/scout-search.py > /tmp/leads.txt; wc -l /tmp/leads.txt
 
 It runs about 15 Eventbrite searches online, plus a few cities that change each day, and about 50 Luma
 searches, worldwide and near 14 cities. It takes a few minutes. It prints upcoming events that aren't on
-BuilderBee yet and whose title names the audience (women, female, girls, non-binary…), online first. These
+BuilderBee yet and whose title names the audience (women, female, girls, non-binary, gender-diverse…), online first. These
 are **leads, not finds**: many are networking, wellness or business events. Go through the list and open the
 ones that look like tech, AI, data, design, gaming or creative-tech events (hackathons, buildathons, build
 nights, game jams, workshops, bootcamps, conferences), then apply section 1 as usual. Read their dates
@@ -139,7 +139,7 @@ search that returned nothing new. Mix:
   `healthcare AI hackathon`, `mental health hackathon`, `site:devpost.com women's health`,
   `site:luma.com femtech`, `site:luma.com health hackathon`.
 - **Gaming & arts hackathons (every run, at least 4 of your searches)**: game jams and gaming or arts
-  hackathons for women and non-binary people. A game jam counts as a `Hackathon`. Tag gaming ones
+  hackathons for women, non-binary and gender-diverse people. A game jam counts as a `Hackathon`. Tag gaming ones
   `Gaming` and art, music, film, creative-coding or generative-art ones `Arts`. Search for things like:
   - `site:itch.io/jam women`, `itch.io jam "non-binary"`, `game jam for women 2027`, `femme game jam`,
     `women game jam` + a city or region;
@@ -149,7 +149,7 @@ search that returned nothing new. Mix:
   - groups that run them: Women in Games (WIGJ), Girls Make Games, Pixelles, Dames Making Games, Femme Game
     Jam, Global Game Jam women-only sites, Code Liberation, Black Girl Gamers, Women in Animation,
     Women in Immersive Tech, Processing Community Day, School for Poetic Computation.
-  The same audience rule applies: only events that are *for* women and/or non-binary people (or a group
+  The same audience rule applies: only events that are *for* women, non-binary and/or gender-diverse people (or a group
   whose stated mission is gender diversity), not general jams that merely welcome everyone.
 - **Devpost / MLH**: women and non-binary hackathons, university women's hackathons (HackHERS, FemmeHacks,
   Technica, WiCHacks, ElleHacks, cmd-f, SheHacks, HackViolet, AthenaHacks, WEHack: add them once 2027

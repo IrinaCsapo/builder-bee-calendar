@@ -33,7 +33,7 @@ export function CommunitiesPage() {
         <p className="how__kicker">Communities</p>
         <h1>Find your people</h1>
         <p className="how__lede">
-          Groups and organisations that run events for women, non-binary people and allies in tech. Follow the ones
+          Groups and organisations that run events for women, non-binary and gender-diverse people, and allies in tech. Follow the ones
           you like so you hear about their next event first.
         </p>
         <dl className="how__stats communities__stats">

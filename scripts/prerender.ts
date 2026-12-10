@@ -84,7 +84,7 @@ const NAV = [['/', 'Events'], ['/communities', 'Communities'], ['/how-it-works',
 function staticPage(main: string): string {
   const browse = [['By type', linkable(TOPICS)], ['By region', linkable(REGIONS)], ['By country', linkable(countryCollections(events))], ['By city', linkable(cityCollections(events))]] as const;
   return `<div class="static-page">
-<header><p><a href="/"><strong>BuilderBee</strong></a>: hackathons and tech events for women, non-binary people and allies</p>
+<header><p><a href="/"><strong>BuilderBee</strong></a>: hackathons and tech events for women, non-binary and gender-diverse people, and allies</p>
 <nav><ul>${NAV.map(([href, text]) => `<li><a href="${href}">${text}</a></li>`).join('')}</ul></nav></header>
 <main>${main}</main>
 <nav><h2>Browse events</h2>${browse.filter(([, l]) => l.length).map(([title, list]) =>
@@ -112,7 +112,7 @@ const ORGANIZATION = {
   url: `${SITE}/`,
   logo: `${SITE}/logo.png`,
   email: CONTACT_EMAIL,
-  description: 'A free calendar of hackathons, workshops, meetups and conferences for women, non-binary people and allies in tech, online and around the world, updated every day.',
+  description: 'A free calendar of hackathons, workshops, meetups and conferences for women, non-binary and gender-diverse people, and allies in tech, online and around the world, updated every day.',
   founder: FOUNDERS.map((f) => ({ '@type': 'Person', name: f.name, jobTitle: f.title, ...(f.linkedin ? { sameAs: [f.linkedin] } : {}) })),
   sameAs: [REPO_URL],
 };
@@ -206,11 +206,11 @@ ${perksOf(e).length ? `<p>What you get: ${perksOf(e).map(esc).join(', ')}${e.per
 // ---- Other pages ------------------------------------------------------------
 
 const PAGES: Meta[] = [
-  { path: '/about', title: 'About · BuilderBee', description: 'One place to find hackathons and tech events for women and non-binary builders, so you can find something to join this month in under 30 seconds.' },
-  { path: '/communities', title: 'Communities · BuilderBee', description: 'Groups and organisations that run events for women, non-binary people and allies in tech. Follow the ones you like so you hear about their next event first.' },
-  { path: '/how-it-works', title: 'How it works · BuilderBee', description: 'How BuilderBee finds, checks and lists hackathons, workshops, meetups and conferences for women, non-binary people and allies in tech.' },
-  { path: '/submit', title: 'Submit an event · BuilderBee', description: 'Know a hackathon, meetup or workshop that welcomes women and non-binary builders? Add it to the BuilderBee calendar. No account needed.' },
-  { path: '/subscribe', title: 'Subscribe · BuilderBee', description: 'Get the latest hackathons and tech events for women and non-binary builders every week, by email or in your own calendar.' },
+  { path: '/about', title: 'About · BuilderBee', description: 'One place to find hackathons and tech events for women, non-binary and gender-diverse builders, so you can find something to join this month in under 30 seconds.' },
+  { path: '/communities', title: 'Communities · BuilderBee', description: 'Groups and organisations that run events for women, non-binary and gender-diverse people, and allies in tech. Follow the ones you like so you hear about their next event first.' },
+  { path: '/how-it-works', title: 'How it works · BuilderBee', description: 'How BuilderBee finds, checks and lists hackathons, workshops, meetups and conferences for women, non-binary and gender-diverse people, and allies in tech.' },
+  { path: '/submit', title: 'Submit an event · BuilderBee', description: 'Know a hackathon, meetup or workshop that welcomes women, non-binary and gender-diverse builders? Add it to the BuilderBee calendar. No account needed.' },
+  { path: '/subscribe', title: 'Subscribe · BuilderBee', description: 'Get the latest hackathons and tech events for women, non-binary and gender-diverse builders every week, by email or in your own calendar.' },
   { path: '/privacy', title: 'Privacy policy · BuilderBee', description: 'What BuilderBee collects (as little as possible) and why. We never sell your data or give it to anyone else.' },
   { path: '/cookies', title: 'Cookie policy · BuilderBee', description: 'BuilderBee doesn’t set any cookies, and there’s no advertising or tracking across sites.' },
 ];
@@ -230,8 +230,8 @@ for (const p of PAGES) {
 write('subscribed.html', render({
   path: '/subscribed', noindex: true,
   title: 'You’re subscribed · BuilderBee',
-  description: 'You’re subscribed to the BuilderBee weekly email: new hackathons, workshops and meetups for women, non-binary people and allies in tech, every Monday.',
-  body: '<h1>You’re subscribed to the BuilderBee weekly email</h1><p>Every Monday morning you’ll get one short email with new hackathons, workshops and meetups for women, non-binary people and allies in tech.</p><p><a href="/">Browse events</a></p>',
+  description: 'You’re subscribed to the BuilderBee weekly email: new hackathons, workshops and meetups for women, non-binary and gender-diverse people, and allies in tech, every Monday.',
+  body: '<h1>You’re subscribed to the BuilderBee weekly email</h1><p>Every Monday morning you’ll get one short email with new hackathons, workshops and meetups for women, non-binary and gender-diverse people, and allies in tech.</p><p><a href="/">Browse events</a></p>',
 }));
 
 // One page per community (/communities/<slug>), with its upcoming events
@@ -311,22 +311,22 @@ ${related.length ? `<p>Browse: ${related.map((c) => `<a href="${c.path}">${esc(c
 <h2>${esc(heading)}</h2>${eventItems(list)}`,
   }));
 }
-const guidesDescription = 'Short, practical guides for women and non-binary people in tech: what to expect at your first hackathon, and the days that celebrate women in tech, with the events that go with them.';
+const guidesDescription = 'Short, practical guides for women, non-binary and gender-diverse people in tech: what to expect at your first hackathon, and the days that celebrate women in tech, with the events that go with them.';
 write('guides.html', render({
   path: '/guides',
   title: 'Guides · BuilderBee',
   description: guidesDescription,
-  body: `<h1>Guides for women and non-binary builders</h1><p>${esc(guidesDescription)}</p>
+  body: `<h1>Guides for women, non-binary and gender-diverse builders</h1><p>${esc(guidesDescription)}</p>
 <ul>${GUIDES.map((g) => `<li><a href="/guides/${g.slug}">${esc(g.title)}</a>: ${esc(g.description)}</li>`).join('')}</ul>`,
 }));
 
 // The home page: canonical address and the full list of upcoming events. Anything unknown falls back to the app.
-const homeDescription = 'Hackathons, buildathons, meetups and workshops for women, non-binary people and allies in tech. Online and around the world.';
+const homeDescription = 'Hackathons, buildathons, meetups and workshops for women, non-binary and gender-diverse people, and allies in tech. Online and around the world.';
 const home = render({
   path: '/',
-  title: 'BuilderBee: hackathons and tech events for women, non-binary people and allies',
+  title: 'BuilderBee: hackathons and tech events for women, non-binary and gender-diverse people',
   description: homeDescription,
-  jsonLd: graph(ORGANIZATION, WEBSITE, itemList('Upcoming events for women and non-binary people in tech', upcoming)),
+  jsonLd: graph(ORGANIZATION, WEBSITE, itemList('Upcoming events for women, non-binary and gender-diverse people in tech', upcoming)),
   body: `<h1>Find your next hackathon</h1>
 <p>${homeDescription}</p><p>${esc(siteSummary(upcoming))}</p>
 <h2>Upcoming events</h2>${eventItems(upcoming)}`,
@@ -362,7 +362,7 @@ write('llms.txt', `# BuilderBee
 
 > ${ORGANIZATION.description}
 
-${siteSummary(upcoming)} Every event is for women and/or non-binary people in tech (some also welcome allies). A daily scout checks organisers' calendars, Luma, Eventbrite and the web, and only lists events whose dates and registration link are confirmed on the official page. Anyone can submit an event. BuilderBee is free, has no ads, sets no cookies and never sells data. Made by Irina and Tracey.
+${siteSummary(upcoming)} Every event is for women, non-binary and/or gender-diverse people in tech (some also welcome allies). A daily scout checks organisers' calendars, Luma, Eventbrite and the web, and only lists events whose dates and registration link are confirmed on the official page. Anyone can submit an event. BuilderBee is free, has no ads, sets no cookies and never sells data. Made by Irina and Tracey.
 
 ## Browse
 - [All upcoming events](${SITE}/)

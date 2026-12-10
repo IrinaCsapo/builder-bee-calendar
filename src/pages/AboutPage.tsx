@@ -30,7 +30,7 @@ export function AboutPage() {
           <p className="how__kicker">About</p>
           <h1>Welcome to the hive</h1>
           <p className="how__lede">
-            One place to find hackathons and tech events for women and non-binary builders, so you can find something
+            One place to find hackathons and tech events for women, non-binary and gender-diverse builders, so you can find something
             to join this month in under 30 seconds.
           </p>
         </header>
@@ -83,7 +83,7 @@ export function AboutPage() {
       <section className="how__section" aria-labelledby="about-problem">
         <h2 id="about-problem">Every event, one list</h2>
         <p className="about__text">
-          Events for women and non-binary builders are out there, but they’re scattered. So we built the calendar we
+          Events for women, non-binary and gender-diverse builders are out there, but they’re scattered. So we built the calendar we
           wished we’d had: every event in one list, filterable by format, place, theme and cost.
         </p>
         <div className="about__flow">

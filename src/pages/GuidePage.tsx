@@ -97,7 +97,7 @@ export function GuidesPage({ guides }: { guides: Guide[] }) {
     <div className="container guide-page">
       <header className="guide-page__head">
         <p className="guide-page__kicker">Guides</p>
-        <h1>Guides for women and non-binary builders</h1>
+        <h1>Guides for women, non-binary and gender-diverse builders</h1>
         <p className="guide-page__lede">
           Short, practical guides: what to expect at your first hackathon, and the days in the year that celebrate
           women in tech, with the events that go with them.

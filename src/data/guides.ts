@@ -39,7 +39,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'what-is-a-hackathon',
     kicker: 'First-timer’s guide',
-    title: 'What is a hackathon? A first-timer’s guide for women and non-binary builders',
+    title: 'What is a hackathon? A first-timer’s guide for women, non-binary and gender-diverse builders',
     description: 'What actually happens at a hackathon, whether you need to code, what it costs, and how to pick your first one, from two people who run a calendar of them.',
     published: '2026-11-25',
     updated: '2026-11-25',
@@ -76,10 +76,10 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
-        heading: 'Why women-only and women and non-binary hackathons?',
+        heading: 'Why hackathons for women, non-binary and gender-diverse people?',
         blocks: [
-          'Plenty of people go to their first hackathon and find they’re one of very few women in the room. Events for women and non-binary people take that away, which makes it easier to ask questions, try bigger ideas and come back for the next one.',
-          'Every event on BuilderBee is for women and/or non-binary people in tech, and some also welcome allies. Each listing quotes the organiser’s own words about who it’s for, so check that before you register.',
+          'Plenty of people go to their first hackathon and find they’re one of very few women in the room. Events for women, non-binary and gender-diverse people take that away, which makes it easier to ask questions, try bigger ideas and come back for the next one.',
+          'Every event on BuilderBee is for women, non-binary and/or gender-diverse people in tech, and some also welcome allies. Each listing quotes the organiser’s own words about who it’s for, so check that before you register.',
         ],
       },
       {
@@ -179,7 +179,7 @@ export const GUIDES: Guide[] = [
         blocks: [
           [
             'Go to an event: there are [online events](/online) you can join from anywhere, every week.',
-            'Build something at a [hackathon](/hackathons) with other women and non-binary builders.',
+            'Build something at a [hackathon](/hackathons) with other women, non-binary and gender-diverse builders.',
             'Write a post about a woman in tech who helped you, and tag her.',
             'Run your own meetup, and [add it to BuilderBee](/submit) so people can find it.',
           ],
