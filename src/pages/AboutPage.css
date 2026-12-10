@@ -38,15 +38,15 @@
 }
 .about__founders { display: grid; gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
 .about__founder {
-  display: flex;
-  flex-wrap: wrap;          /* narrow cards: the LinkedIn button moves under the text */
-  align-items: center;
+  display: grid;
+  grid-template-columns: 5rem 1fr;   /* photo, then the text with the buttons lined up under it */
+  align-items: start;
   gap: var(--space-3);
   padding: var(--space-4);
   border: 1px solid var(--color-border);
   border-radius: 20px;
 }
-.about__who { display: grid; flex: 1 1 12rem; gap: 2px; }
+.about__who { display: grid; gap: 2px; }
 .about__role { font-size: var(--text-sm); font-weight: 600; }
 .about__title { font-size: var(--text-sm); line-height: 1.4; }
 .about__avatar {
@@ -73,8 +73,8 @@
   font-size: var(--text-sm);
   text-decoration: none;
 }
-.about__links { display: flex; flex-wrap: wrap; gap: var(--space-2); }
-.about__avatar--photo { object-fit: cover; align-self: flex-start; }
+.about__links { grid-column: 2; display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.about__avatar--photo { object-fit: cover; }
 .about__linkedin:hover { background: #000; color: #fff; }
 
 /* ---- Scattered → one list ---- */
@@ -131,3 +131,9 @@
   border-radius: 20px;
 }
 .about__values li + li { margin-top: 0; }
+
+/* Phones: a smaller photo leaves room for both buttons side by side under the text */
+@media (max-width: 30rem) {
+  .about__founder { grid-template-columns: 3.5rem 1fr; padding: var(--space-3); }
+  .about__founder .about__avatar { width: 3.5rem; height: 3.5rem; }
+}
