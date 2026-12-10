@@ -65,7 +65,7 @@ export function AboutPage() {
                 {f.portfolio && (
                   <a className="about__linkedin" href={f.portfolio} target="_blank" rel="noopener noreferrer">
                     Portfolio <ArrowUpRightIcon className="icon" aria-hidden="true" />
-                    <span className="visually-hidden"> ({f.name}’s design portfolio, opens in a new tab)</span>
+                    <span className="visually-hidden"> ({f.name}’s portfolio, opens in a new tab)</span>
                   </a>
                 )}
                 {f.linkedin && (

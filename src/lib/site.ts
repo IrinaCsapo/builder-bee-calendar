@@ -33,7 +33,8 @@ export const FOUNDERS = [
   {
     name: 'Tracey',
     linkedin: 'https://www.linkedin.com/in/traceywindsor-host/',
-    title: 'On-Camera Host, Talent & Creative Director | Social-First Series, Branded Entertainment & Immersive Experiences | Technology, Finance & Economics Fluent',
+    portfolio: 'https://traceywindsor.lovable.app',
+    title: 'On-Camera Host, Talent & Creative Director | Social-First Series, Branded Entertainment & Immersive Experiences | Technology, Finance & Economics',
   },
 ];
 
