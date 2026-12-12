@@ -4562,5 +4562,28 @@
     "registration_url": "https://luma.com/a8mshjxr",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/5t/750dee71-31ca-4c66-be9f-68a2bdfb0cf9.jpg",
     "source": "https://luma.com/a8mshjxr"
+  },
+  {
+    "id": "willa-beyond-the-basic-dashboard-2027",
+    "title": "Beyond the Basic Dashboard: Claude Hacks for a Setup That Runs Your Day",
+    "organiser": "Willa (Women Innovating, Learning, and Leading in AI)",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-02-11",
+    "end_date": "2027-02-11",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Willa is where women go to keep up with AI",
+    "level": "All levels",
+    "cost": "Paid",
+    "price": "$59",
+    "registration_url": "https://luma.com/beyond-the-basic-dashboard",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/ix/672a309d-bda3-4356-8453-df304e49049e.jpg",
+    "source": "https://luma.com/beyond-the-basic-dashboard"
   }
 ]
