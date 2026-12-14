@@ -4607,5 +4607,99 @@
     "registration_url": "https://www.eventbrite.co.uk/e/switch-on-free-30-minute-ai-taster-for-women-online-tickets-2006307805655",
     "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199492361%2F3013367488815%2F1%2Foriginal.20261209-165801?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f6eb6b9e39d269ec5857409eb403b223",
     "source": "https://www.eventbrite.co.uk/e/switch-on-free-30-minute-ai-taster-for-women-online-tickets-2006307805655"
+  },
+  {
+    "id": "django-girls-puebla-2027",
+    "title": "Django Girls Puebla 2027: Learn Web Development with Python and Django in the Age of AI",
+    "organiser": "Django Girls & 0xAI Builders",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-16",
+    "timezone": "America/Mexico_City",
+    "city": "San Andrés Cholula",
+    "country": "Mexico",
+    "region": "LatAm",
+    "venue": "Ni Diablo Ni Santo (NINI)",
+    "lat": 19.05,
+    "lng": -98.302,
+    "themes": [
+      "AI"
+    ],
+    "audience": "Para mujeres que nunca han programado. Somos trans-incluyentes.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://luma.com/a8wb62xq",
+    "deadline": "2027-01-01",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/vv/7ce69b82-39fa-48aa-885a-5e546ac8529f.png",
+    "source": "https://djangogirls.org/en/puebla/"
+  },
+  {
+    "id": "willa-ready-to-go-fractional-2027",
+    "title": "Ready to Go Fractional? How to Use AI to Start Something on the Side",
+    "organiser": "Willa (Women Innovating, Learning, and Leading in AI)",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-01-12",
+    "end_date": "2027-01-12",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Willa is where women go to keep up with AI",
+    "level": "All levels",
+    "cost": "Paid",
+    "price": "$59",
+    "registration_url": "https://luma.com/ready-to-go-fractional",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/dz/b05989ba-0891-4549-8bb8-d42ebdaa460c.jpg",
+    "source": "https://luma.com/ready-to-go-fractional"
+  },
+  {
+    "id": "willa-february-member-show-and-tell-2027",
+    "title": "Built by Willa: February Member Show & Tell",
+    "organiser": "Willa",
+    "event_type": "Meetup",
+    "format": "Online",
+    "start_date": "2027-02-16",
+    "end_date": "2027-02-16",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women learning and sharing practical AI (Willa community)",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/willa-february-showandtell",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/nl/ae083435-5b97-43ac-a554-1861a96c49c6.png",
+    "source": "https://luma.com/willa-february-showandtell"
+  },
+  {
+    "id": "womenxai-2027-ai-toolkit-leaders-2027",
+    "title": "Your 2027 AI Toolkit for Leaders",
+    "organiser": "WOMEN x AI",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-02-10",
+    "end_date": "2027-02-10",
+    "timezone": "America/Los_Angeles",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "WOMEN x AI community: women working across AI and technology",
+    "level": "All levels",
+    "cost": "Paid",
+    "price": "$39–$79",
+    "registration_url": "https://luma.com/a8mshjxr",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/5t/750dee71-31ca-4c66-be9f-68a2bdfb0cf9.jpg",
+    "source": "https://luma.com/a8mshjxr"
   }
 ]
