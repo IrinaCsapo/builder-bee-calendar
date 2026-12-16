@@ -4701,5 +4701,53 @@
     "registration_url": "https://luma.com/a8mshjxr",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/5t/750dee71-31ca-4c66-be9f-68a2bdfb0cf9.jpg",
     "source": "https://luma.com/a8mshjxr"
+  },
+  {
+    "id": "curious-women-in-ai-feb-2027",
+    "title": "Curious Women in AI (February)",
+    "organiser": "Curious Women in AI",
+    "event_type": "Meetup",
+    "format": "In person",
+    "start_date": "2027-02-02",
+    "end_date": "2027-02-02",
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women who want to figure out AI together, whatever their starting point",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/cja44jd3",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/2f/85599e9b-9233-4495-a9b6-ee0c964077bf.png",
+    "source": "https://luma.com/cja44jd3"
+  },
+  {
+    "id": "curious-women-in-ai-mar-2027",
+    "title": "Curious Women in AI (March)",
+    "organiser": "Curious Women in AI",
+    "event_type": "Meetup",
+    "format": "In person",
+    "start_date": "2027-03-02",
+    "end_date": "2027-03-02",
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women who want to figure out AI together, whatever their starting point",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/0uvprv0c",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/2f/85599e9b-9233-4495-a9b6-ee0c964077bf.png",
+    "source": "https://luma.com/0uvprv0c"
   }
 ]
