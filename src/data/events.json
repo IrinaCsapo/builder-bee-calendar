@@ -5075,5 +5075,60 @@
     "perks_detail": "Meal provided; a coach for each small group",
     "image_url": "https://djangogirls.org/uploads/stock_pictures/picture01.jpg",
     "source": "https://djangogirls.org/en/portharcourt/"
+  },
+  {
+    "id": "she-builds-vibecoden-munich-2027",
+    "title": "She Builds: Vibecoden für Women in Business",
+    "organiser": "María Bohórquez (community initiative)",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2027-01-20",
+    "end_date": "2027-01-20",
+    "timezone": "Europe/Berlin",
+    "city": "München",
+    "country": "Germany",
+    "region": "Europe",
+    "venue": "Stemmerhof, Plinganserstraße 6",
+    "lat": 48.1351,
+    "lng": 11.582,
+    "themes": [
+      "AI",
+      "No-code"
+    ],
+    "audience": "Gründerinnen, Selbstständige und Frauen in Business-Rollen. Kein Tech-Hintergrund nötig.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://luma.com/v9yagwn2",
+    "perks": [
+      "Mentoring"
+    ],
+    "perks_detail": "Personal support while you build; support in German, English and Spanish",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/k5/91db4a09-e672-444e-af5f-c2a596ebd80e.png",
+    "source": "https://luma.com/v9yagwn2"
+  },
+  {
+    "id": "women-in-code-ai-web-page-workshop-paris-2027",
+    "title": "Atelier : fais ta page web avec l'IA, puis rencontre des femmes de la tech",
+    "organiser": "Women in Code FR",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2027-01-26",
+    "end_date": "2027-01-26",
+    "timezone": "Europe/Paris",
+    "city": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "venue": "Cité Audacieuse (Fondation des Femmes), 9 rue de Vaugirard",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "themes": [
+      "AI"
+    ],
+    "audience": "Réservé aux femmes et aux jeunes filles, à partir de 17 ans",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://luma.com/t2o933zn",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/p5/fc3f9016-7c5c-40ac-8b98-e36abd70e275.png",
+    "source": "https://luma.com/t2o933zn"
   }
 ]
