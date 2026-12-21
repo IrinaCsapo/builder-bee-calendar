@@ -5130,5 +5130,73 @@
     "registration_url": "https://luma.com/t2o933zn",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/p5/fc3f9016-7c5c-40ac-8b98-e36abd70e275.png",
     "source": "https://luma.com/t2o933zn"
+  },
+  {
+    "id": "willa-10x-marketer-ai-agents-2027",
+    "title": "How to Become a 10x Marketer Using AI Agents",
+    "organiser": "Willa (Women Innovating, Learning, and Leading in AI)",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-02-03",
+    "end_date": "2027-02-03",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI",
+      "Marketing"
+    ],
+    "audience": "Willa is where women go to keep up with AI",
+    "level": "All levels",
+    "cost": "Paid",
+    "price": "$59",
+    "registration_url": "https://luma.com/10x-marketer-ai-agents",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/pa/f25340f9-8598-4489-8e48-d9ffe1bacc67.jpg",
+    "source": "https://luma.com/10x-marketer-ai-agents"
+  },
+  {
+    "id": "wdai-show-dont-tell-jan-2027",
+    "title": "Show, Don't Tell - January 2027",
+    "organiser": "Women Defining AI",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-01-28",
+    "end_date": "2027-01-28",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women Defining AI community: members share actionable AI use cases and workflows",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/women-qy9i",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/api-uploads/y6/e6447891-05fc-4d53-9e5e-f884f49411e0.jpg",
+    "source": "https://luma.com/women-qy9i"
+  },
+  {
+    "id": "wdai-test-drive-thursdays-jan-2027",
+    "title": "Test Drive Thursdays: Beta Test Real AI Products",
+    "organiser": "Women Defining AI",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-01-14",
+    "end_date": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women in AI and tech (Women Defining AI community)",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/women-ts1l",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/api-uploads/tm/2466fee6-5c7e-40c7-b934-e4f038b3cbcb.jpg",
+    "source": "https://luma.com/women-ts1l"
   }
 ]
