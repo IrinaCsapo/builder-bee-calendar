@@ -5398,5 +5398,51 @@
     "registration_url": "https://luma.com/z64vovmq",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/event-covers/3p/f89f612e-0693-4766-8f25-a90159c1be43.png",
     "source": "https://luma.com/z64vovmq"
+  },
+  {
+    "id": "women-in-design-conference-2027",
+    "title": "Women in Design Conference 2027",
+    "organiser": "UX Woman",
+    "event_type": "Conference",
+    "format": "Online",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-29",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "Design",
+      "AI"
+    ],
+    "audience": "Women in Design Conference by UX Woman, for career changers moving into UX design and women starting a product business",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://www.eventbrite.com/e/women-in-design-conference-2027-tickets-2004149374730",
+    "image_url": "https://cdn.evbuc.com/images/1196956292/2645887045081/1/original.20261030-202921",
+    "source": "https://www.eventbrite.com/e/women-in-design-conference-2027-tickets-2004149374730"
+  },
+  {
+    "id": "pyladies-vancouver-first-open-source-contribution-2027",
+    "title": "Your First Open Source Contribution: A Python Workshop",
+    "organiser": "PyLadies Vancouver",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2027-02-13",
+    "end_date": "2027-02-13",
+    "timezone": "America/Vancouver",
+    "city": "Vancouver",
+    "country": "Canada",
+    "region": "North America",
+    "venue": "Improving Vancouver, 116 West 6th Avenue, Suite 300",
+    "lat": 49.2663,
+    "lng": -123.1139,
+    "themes": [],
+    "audience": "PyLadies Vancouver, a community for women and gender-diverse people in Python",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://vancouver.pyladies.com/events/first-open-source-contribution-workshop/",
+    "image_url": "https://vancouver.pyladies.com/img/pyladiesvancouver-hero-img.png",
+    "source": "https://vancouver.pyladies.com/events/first-open-source-contribution-workshop/"
   }
 ]
