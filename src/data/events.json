@@ -5444,5 +5444,107 @@
     "registration_url": "https://vancouver.pyladies.com/events/first-open-source-contribution-workshop/",
     "image_url": "https://vancouver.pyladies.com/img/pyladiesvancouver-hero-img.png",
     "source": "https://vancouver.pyladies.com/events/first-open-source-contribution-workshop/"
+  },
+  {
+    "id": "she-in-the-loop-ai-agents-online-2027",
+    "title": "AI Agents at Work: Build One Online in 90 Minutes",
+    "organiser": "She's in the Loop (Women in AI Milano)",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-01-12",
+    "end_date": "2027-01-12",
+    "timezone": "Europe/Rome",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI",
+      "No-code"
+    ],
+    "audience": "A community for women who want to understand AI, build with it and use it to their advantage. No technical background or coding experience required.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://www.meetup.com/meetup-group-skricsnc/events/317821243",
+    "image_url": "https://secure.meetupstatic.com/photos/event/9/6/e/c/600_537578636.jpeg",
+    "source": "https://www.meetup.com/meetup-group-skricsnc/"
+  },
+  {
+    "id": "chicago-women-in-ai-loop-her-in-lovable-2027",
+    "title": "Loop Her In: Build with Lovable",
+    "organiser": "Chicago Women in AI",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2027-01-21",
+    "end_date": "2027-01-21",
+    "timezone": "America/Chicago",
+    "city": "Chicago",
+    "country": "United States",
+    "region": "North America",
+    "lat": 41.8781,
+    "lng": -87.6298,
+    "themes": [
+      "AI",
+      "No-code"
+    ],
+    "audience": "An independent community for women in Chicago who want to explore, learn, and build with AI. No coding experience needed.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://luma.com/i6w40xyc",
+    "perks": [
+      "Mentoring"
+    ],
+    "perks_detail": "Build a working prototype with help from mentors and other participants",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/z5/3d84a849-5271-4799-a390-8dd620cd0a29.png",
+    "source": "https://luma.com/i6w40xyc"
+  },
+  {
+    "id": "cafe-em-codigo-mulheres-ia-devin-sao-paulo-2027",
+    "title": "Café em Código Experience: Mulheres na Tecnologia (AI agents with Devin)",
+    "organiser": "Café em Código",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2027-03-06",
+    "end_date": "2027-03-06",
+    "timezone": "America/Sao_Paulo",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "region": "LatAm",
+    "venue": "FIAP Paulista, Av. Paulista 1106",
+    "lat": -23.5505,
+    "lng": -46.6333,
+    "themes": [
+      "AI"
+    ],
+    "audience": "Exclusivamente mulheres: estudantes, desenvolvedoras, profissionais de tecnologia, mulheres em transição de carreira e interessadas em IA (special edition for International Women's Day).",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/sfqk8uoh",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/v1/dda52e4a-2d9a-4d47-96c4-3bd9fa200172.jpg",
+    "source": "https://luma.com/sfqk8uoh"
+  },
+  {
+    "id": "mulheres-que-transformam-tecnologia-florianopolis-2027",
+    "title": "Tech Summit: Mulheres Que Transformam a Tecnologia",
+    "organiser": "Café em Código",
+    "event_type": "Conference",
+    "format": "In person",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-23",
+    "timezone": "America/Sao_Paulo",
+    "city": "Florianópolis",
+    "country": "Brazil",
+    "region": "LatAm",
+    "venue": "HostGator Brasil, Rua Lauro Linhares 589",
+    "lat": -27.5954,
+    "lng": -48.548,
+    "themes": [
+      "AI"
+    ],
+    "audience": "Encontro dedicado ao protagonismo feminino na tecnologia, para mulheres na tecnologia, da programação à liderança.",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/lyqs2xe2",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/fk/e01b0a96-128a-4188-b107-7beb50af6ebc.jpg",
+    "source": "https://luma.com/lyqs2xe2"
   }
 ]
