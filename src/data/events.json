@@ -5546,5 +5546,33 @@
     "registration_url": "https://luma.com/lyqs2xe2",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/fk/e01b0a96-128a-4188-b107-7beb50af6ebc.jpg",
     "source": "https://luma.com/lyqs2xe2"
+  },
+  {
+    "id": "hackviolet-2027",
+    "title": "HackViolet 2027",
+    "organiser": "Association of Women in Computing, Virginia Tech",
+    "event_type": "Hackathon",
+    "format": "In person",
+    "start_date": "2027-02-19",
+    "end_date": "2027-02-21",
+    "timezone": "America/New_York",
+    "city": "Blacksburg",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Goodwin Hall, Virginia Tech",
+    "lat": 37.2296,
+    "lng": -80.4139,
+    "themes": [],
+    "audience": "Virginia Tech's premier female-empowerment hackathon: a female-empowerment event, not female-only; students of all genders, 18+, no experience needed",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "perks": [
+      "Food & drinks",
+      "Mentoring"
+    ],
+    "perks_detail": "Food, mentors and beginner workshops throughout the weekend",
+    "registration_url": "https://hackviolet.com/register",
+    "image_url": "https://www.hackviolet.com/hackviolet-bg-poster.jpg",
+    "source": "https://hackviolet.com"
   }
 ]
