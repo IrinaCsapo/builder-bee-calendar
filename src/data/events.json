@@ -5675,5 +5675,30 @@
     "audience": "Women curious about AI; launch of the WAAI Ann Arbor Hub",
     "registration_url": "https://luma.com/coodjlaa",
     "source": "https://luma.com/coodjlaa"
+  },
+  {
+    "id": "women-in-data-hackathon-2027",
+    "title": "Women in Data: Building real-world AI systems that drive impact",
+    "organiser": "Women in Data",
+    "event_type": "Hackathon",
+    "format": "Online",
+    "start_date": "2027-01-20",
+    "end_date": "2027-01-23",
+    "timezone": "UTC",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI",
+      "Health",
+      "Social impact"
+    ],
+    "audience": "A global online hackathon for college students: data scientists, analysts, ML engineers and builders creating real-world, decision-ready AI systems. Teams of 2 to 5. \"This is not a beginner sandbox.\"",
+    "level": "Advanced",
+    "cost": "Free",
+    "prize": "€500+ in prizes",
+    "registration_url": "https://women-in-data-2026.devpost.com/",
+    "image_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/019/765/datas/large.jpg",
+    "source": "https://women-in-data-2026.devpost.com/"
   }
 ]
