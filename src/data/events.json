@@ -5625,5 +5625,55 @@
     "perks_detail": "Learn from mentors, build a prototype or MVP and pitch to judges",
     "image_url": "https://www.eventbrite.ie/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199554024%252F1343241417623%252F1%252Foriginal.20261210-150132%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.498%26fp-y%3D0.519%26s%3Da2cb62385af324de5da20f4691fde99f&w=940&q=75",
     "source": "https://www.eventbrite.ie/e/techstars-startup-weekend-women-dublin-2027-5th-to-7th-march-tickets-2006382423840"
+  },
+  {
+    "organiser": "Women Applying AI",
+    "event_type": "Meetup",
+    "format": "In person",
+    "region": "North America",
+    "country": "United States",
+    "themes": [
+      "AI"
+    ],
+    "level": "All levels",
+    "cost": "Free",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/event-covers/fv/e0012d90-5f2c-402b-bb29-d6a850867e9e.png",
+    "id": "women-applying-ai-live-boston-2027",
+    "title": "Women Applying AI Live - Boston",
+    "start_date": "2027-01-11",
+    "end_date": "2027-01-11",
+    "timezone": "America/New_York",
+    "city": "Boston",
+    "venue": "High Street Place Food Hall",
+    "lat": 42.3542,
+    "lng": -71.0556,
+    "audience": "Women in the Boston area who are building with AI",
+    "registration_url": "https://luma.com/1dh8nze5",
+    "source": "https://luma.com/1dh8nze5"
+  },
+  {
+    "organiser": "Women Applying AI",
+    "event_type": "Meetup",
+    "format": "In person",
+    "region": "North America",
+    "country": "United States",
+    "themes": [
+      "AI"
+    ],
+    "level": "All levels",
+    "cost": "Free",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/event-covers/fv/e0012d90-5f2c-402b-bb29-d6a850867e9e.png",
+    "id": "women-applying-ai-live-ann-arbor-hub-2027",
+    "title": "Women Applying AI Live! Ann Arbor Hub: The Future is Ours to Design",
+    "start_date": "2027-01-13",
+    "end_date": "2027-01-13",
+    "timezone": "America/Detroit",
+    "city": "Ann Arbor",
+    "venue": "Ann Arbor SPARK",
+    "lat": 42.2808,
+    "lng": -83.743,
+    "audience": "Women curious about AI; launch of the WAAI Ann Arbor Hub",
+    "registration_url": "https://luma.com/coodjlaa",
+    "source": "https://luma.com/coodjlaa"
   }
 ]
