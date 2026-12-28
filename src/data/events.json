@@ -5747,5 +5747,28 @@
     "registration_url": "https://www.eventbrite.com.au/e/breaking-barriers-2027-an-iwd-summit-for-women-in-digital-marketing-tech-tickets-2005734626260",
     "image_url": "https://www.eventbrite.com.au/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199029713%252F2465551551641%252F1%252Foriginal.20261202-003525%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3Ddc47de33e0e8c14456d4d94e69603a69&w=940&q=75",
     "source": "https://www.eventbrite.com.au/e/breaking-barriers-2027-an-iwd-summit-for-women-in-digital-marketing-tech-tickets-2005734626260"
+  },
+  {
+    "id": "buildable-summit-2027",
+    "title": "Buildable Summit: build the app, the business, the solution, with AI",
+    "organiser": "Nina Kolari",
+    "event_type": "Conference",
+    "format": "Online",
+    "start_date": "2027-03-30",
+    "end_date": "2027-04-03",
+    "timezone": "UTC",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI",
+      "No-code"
+    ],
+    "audience": "For anyone who wants to build an app with AI: an electrician, a teacher, a coach or someone who loves to crochet. You don't need to know how to code. Bring your curiosity and an idea.",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://buildablesummit.com/",
+    "image_url": "https://buildablesummit.com/__l5e/og-image/YdDFIjZzqMr1zmlbd448ZuGzjKr_fbtiFo8J6Y6Z7Tg/lovp_2t9vqq3a0b9ce8hda5y6q4da0m/6326870968fcaf696915eb77f4b59201_1798462770025.png",
+    "source": "https://buildablesummit.com/"
   }
 ]
