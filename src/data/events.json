@@ -5700,5 +5700,52 @@
     "registration_url": "https://women-in-data-2026.devpost.com/",
     "image_url": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/019/765/datas/large.jpg",
     "source": "https://women-in-data-2026.devpost.com/"
+  },
+  {
+    "id": "free-ai-webinar-for-women-kinship-2027",
+    "title": "Free AI Webinar for Women: Let AI Do the Heavy Lifting",
+    "organiser": "Kinship London",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-02-03",
+    "end_date": "2027-02-03",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "A free, beginner-friendly online session for women on using AI agents to organise your life and business in the background.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://www.eventbrite.co.uk/e/free-ai-webinar-for-women-let-ai-do-the-heavy-lifting-kinship-skills-tickets-2006836477928",
+    "image_url": "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199900282%252F3022097761917%252F1%252Foriginal.20261216-124848%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.052%26fp-y%3D0.434%26s%3D3790e3ee283007653c382f3e80c52355&w=940&q=75",
+    "source": "https://www.eventbrite.co.uk/e/free-ai-webinar-for-women-let-ai-do-the-heavy-lifting-kinship-skills-tickets-2006836477928"
+  },
+  {
+    "id": "breaking-barriers-iwd-summit-sydney-2027",
+    "title": "Breaking Barriers 2027: An IWD Summit for Women in Digital Marketing & Tech",
+    "organiser": "Women in SEO & Digital Marketing (WiSDM)",
+    "event_type": "Conference",
+    "format": "In person",
+    "start_date": "2027-03-10",
+    "end_date": "2027-03-10",
+    "timezone": "Australia/Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "region": "Oceania",
+    "themes": [
+      "Marketing"
+    ],
+    "audience": "International Women's Day 2027 summit for women in digital marketing and tech, with global headliners and panels.",
+    "level": "All levels",
+    "cost": "Paid",
+    "price": "A$27–A$32",
+    "lat": -33.8688,
+    "lng": 151.2093,
+    "registration_url": "https://www.eventbrite.com.au/e/breaking-barriers-2027-an-iwd-summit-for-women-in-digital-marketing-tech-tickets-2005734626260",
+    "image_url": "https://www.eventbrite.com.au/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199029713%252F2465551551641%252F1%252Foriginal.20261202-003525%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3Ddc47de33e0e8c14456d4d94e69603a69&w=940&q=75",
+    "source": "https://www.eventbrite.com.au/e/breaking-barriers-2027-an-iwd-summit-for-women-in-digital-marketing-tech-tickets-2005734626260"
   }
 ]
