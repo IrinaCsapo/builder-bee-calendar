@@ -5770,5 +5770,79 @@
     "registration_url": "https://buildablesummit.com/",
     "image_url": "https://buildablesummit.com/__l5e/og-image/YdDFIjZzqMr1zmlbd448ZuGzjKr_fbtiFo8J6Y6Z7Tg/lovp_2t9vqq3a0b9ce8hda5y6q4da0m/6326870968fcaf696915eb77f4b59201_1798462770025.png",
     "source": "https://buildablesummit.com/"
+  },
+  {
+    "id": "build-with-lovable-lunch-hour-workshop-2027",
+    "title": "VIRTUAL - Build with Lovable: Lunch Hour Workshop",
+    "organiser": "Audacious AF",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-01-14",
+    "end_date": "2027-01-14",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI",
+      "No-code"
+    ],
+    "audience": "Audacious AF is a community for women leaders who want to shape AI, not just keep up with it",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://luma.com/audacious-gga3",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/ty/e3b38eb4-02dc-47d8-afe7-04096c08551a.png",
+    "source": "https://luma.com/audacious-gga3"
+  },
+  {
+    "id": "woven-conference-10-2027",
+    "title": "10th Woven Conference | Women in Data and AI",
+    "organiser": "Woven Events",
+    "event_type": "Conference",
+    "format": "In person",
+    "start_date": "2027-05-07",
+    "end_date": "2027-05-07",
+    "timezone": "America/Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "region": "North America",
+    "venue": "Arcadian Court",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "themes": [
+      "AI"
+    ],
+    "audience": "Woven for Women in Data and AI",
+    "level": "All levels",
+    "cost": "Paid",
+    "price": "CA$587",
+    "registration_url": "https://luma.com/wovenconference10",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/ut/5b6b4f1e-002c-485f-afeb-db5f378cc2d4.jpg",
+    "source": "https://luma.com/wovenconference10"
+  },
+  {
+    "id": "automate-elevate-delegate-ai-for-women-leaders-2027",
+    "title": "Automate. Elevate. Delegate™: AI for Women Leaders",
+    "organiser": "Stronger Systems Group",
+    "event_type": "Workshop",
+    "format": "In person",
+    "start_date": "2027-01-30",
+    "end_date": "2027-01-30",
+    "timezone": "America/New_York",
+    "city": "New York",
+    "country": "United States",
+    "region": "North America",
+    "venue": "28 Liberty Street",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "themes": [
+      "AI"
+    ],
+    "audience": "Professional women and entrepreneurs curious about AI who want practical skills",
+    "level": "Beginner friendly",
+    "cost": "Paid",
+    "price": "$248",
+    "registration_url": "https://www.eventbrite.com/e/automate-elevate-delegatetm-ai-for-women-leaders-tickets-2007249621652",
+    "source": "https://www.eventbrite.com/e/automate-elevate-delegatetm-ai-for-women-leaders-tickets-2007249621652"
   }
 ]
