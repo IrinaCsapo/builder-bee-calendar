@@ -5890,5 +5890,27 @@
     "registration_url": "https://luma.com/ai-champion-at-work",
     "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/u2/5c7b31d8-83ce-4694-bc93-55420a1a7475.jpg",
     "source": "https://luma.com/ai-champion-at-work"
+  },
+  {
+    "id": "waymaker-build-your-idea-2027",
+    "title": "Build Your Idea with Waymaker: free live AI workshop for women",
+    "organiser": "Waymaker",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-02-27",
+    "end_date": "2027-02-27",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women with a skill, side hustle or business idea they want to turn into a first offer using AI.",
+    "level": "Beginner friendly",
+    "cost": "Free",
+    "registration_url": "https://waymaker.cx/workshop/build-your-idea",
+    "image_url": "https://waymaker.cx/waymaker-hero.jpg",
+    "source": "https://waymaker.cx/workshop/build-your-idea"
   }
 ]
