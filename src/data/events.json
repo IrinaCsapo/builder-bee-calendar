@@ -5844,5 +5844,51 @@
     "price": "$248",
     "registration_url": "https://www.eventbrite.com/e/automate-elevate-delegatetm-ai-for-women-leaders-tickets-2007249621652",
     "source": "https://www.eventbrite.com/e/automate-elevate-delegatetm-ai-for-women-leaders-tickets-2007249621652"
+  },
+  {
+    "id": "willa-new-year-kickoff-ai-careers-2027",
+    "title": "New Year Kickoff: Let's Talk About AI and Our Careers",
+    "organiser": "Willa (Women Innovating, Learning, and Leading in AI)",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-07",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Willa is where women go to keep up with AI",
+    "level": "All levels",
+    "cost": "Paid",
+    "price": "$59",
+    "registration_url": "https://luma.com/new-year-ai-careers",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/vw/1ec73545-8ffc-4307-90a6-1a9a0fe415fb.jpg",
+    "source": "https://luma.com/new-year-ai-careers"
+  },
+  {
+    "id": "willa-ai-champion-at-work-2027",
+    "title": "How to Be the AI Champion at Work: Getting Buy-In for AI on Your Team",
+    "organiser": "Willa (Women Innovating, Learning, and Leading in AI)",
+    "event_type": "Workshop",
+    "format": "Online",
+    "start_date": "2027-02-18",
+    "end_date": "2027-02-18",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "themes": [
+      "AI"
+    ],
+    "audience": "Willa is where women go to keep up with AI",
+    "level": "All levels",
+    "cost": "Paid",
+    "price": "$59",
+    "registration_url": "https://luma.com/ai-champion-at-work",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/uploads/u2/5c7b31d8-83ce-4694-bc93-55420a1a7475.jpg",
+    "source": "https://luma.com/ai-champion-at-work"
   }
 ]
