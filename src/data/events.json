@@ -5912,5 +5912,29 @@
     "registration_url": "https://waymaker.cx/workshop/build-your-idea",
     "image_url": "https://waymaker.cx/waymaker-hero.jpg",
     "source": "https://waymaker.cx/workshop/build-your-idea"
+  },
+  {
+    "id": "claude-conversation-women-building-ai-seattle-2027",
+    "title": "Seattle | Claude Conversation: Women Building with AI",
+    "organiser": "Claude Community Events",
+    "event_type": "Meetup",
+    "format": "In person",
+    "start_date": "2027-01-14",
+    "end_date": "2027-01-14",
+    "timezone": "America/Los_Angeles",
+    "city": "Seattle",
+    "country": "United States",
+    "region": "North America",
+    "lat": 47.6062,
+    "lng": -122.3321,
+    "themes": [
+      "AI"
+    ],
+    "audience": "Women and allies who run a business or want to start one, build their own projects and tools, or join startups that build with AI.",
+    "level": "All levels",
+    "cost": "Free",
+    "registration_url": "https://luma.com/claude-convo",
+    "image_url": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=scale-down,width=800/api-uploads/uu/bec7a45f-8eb5-400c-8869-407da21f11b7.png",
+    "source": "https://luma.com/claude-convo"
   }
 ]
